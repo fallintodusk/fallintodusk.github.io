@@ -3,5 +3,14 @@
   "title": "ALIS — World Reborn",
   "home_page_url": "https://fall.is/",
   "feed_url": "https://fall.is/feeds/microblog.json",
-  "items": []
+  "items": [
+    {
+      "id": "https://fall.is/core/000001-why-we-make-al/",
+      "url": "https://fall.is/core/000001-why-we-make-al/",
+      "title": "Why We Make ALIS: The Enemy Within",
+      "summary": "We accept the challenge - to create a world harsh and real down to the last detail, without killing the soul of the game.",
+      "content_html": "<p>We accept the challenge - to create a world harsh and real down to the last detail, without killing the soul of the game.</p>",
+      "date_published": "2026-11-30T17:35:42+00:00"
+    }
+  ]
 }
