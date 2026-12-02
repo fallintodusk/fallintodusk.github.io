@@ -5,6 +5,12 @@
   "feed_url": "https://fall.is/feeds/microblog.json",
   "items": [
     {
+      "id": "https://fall.is/news/n000001-json-pipeline/",
+      "url": "https://fall.is/news/n000001-json-pipeline/",
+      "content_html": "<p>Free open-source UE5 content automation: JSON to DataAssets to live editor updates</p><p>A free, open-source Unreal Engine 5 editor toolchain is available for developers working on data-heavy projects.</p><p><img src=\"https://lh3.googleusercontent.com/d/1HpqPQKF4KFShnHcbJCtgtI0S4883m-yJ\" alt=\"Free open-source UE5 content automation: JSON to DataAssets to live editor updates\"></p><p><a href=\"https://fall.is/news/n000001-json-pipeline/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-02T11:43:34+00:00"
+    },
+    {
       "id": "https://fall.is/core/000001-why-we-make-al/",
       "url": "https://fall.is/core/000001-why-we-make-al/",
       "title": "Why We Make ALIS: The Enemy Within",
