@@ -5,6 +5,12 @@
   "feed_url": "https://fall.is/feeds/microblog.json",
   "items": [
     {
+      "id": "https://fall.is/news/n000004-alis-2-0-0-world-reborn/",
+      "url": "https://fall.is/news/n000004-alis-2-0-0-world-reborn/",
+      "content_html": "<p>🎮 Explore real cities in ALIS — play release 2.0.0</p><p>For players:</p><p><img src=\"https://lh3.googleusercontent.com/d/1jnu-7iSAA9KZ0mQt5BqFwAL_tC2UgXhr\" alt=\"Explore real cities in ALIS — play release 2.0.0\"></p><p><a href=\"https://fall.is/news/n000004-alis-2-0-0-world-reborn/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-04T09:01:23+00:00"
+    },
+    {
       "id": "https://fall.is/news/n000001-json-pipeline/",
       "url": "https://fall.is/news/n000001-json-pipeline/",
       "content_html": "<p>Free open-source UE5 content automation: JSON to DataAssets to live editor updates</p><p>A free, open-source Unreal Engine 5 editor toolchain is available for developers working on data-heavy projects.</p><p><img src=\"https://lh3.googleusercontent.com/d/1HpqPQKF4KFShnHcbJCtgtI0S4883m-yJ\" alt=\"Free open-source UE5 content automation: JSON to DataAssets to live editor updates\"></p><p><a href=\"https://fall.is/news/n000001-json-pipeline/\">Read more on fall.is</a></p>",
