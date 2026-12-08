@@ -5,6 +5,12 @@
   "feed_url": "https://fall.is/feeds/microblog.json",
   "items": [
     {
+      "id": "https://fall.is/vision/000002-the-alis-codex/",
+      "url": "https://fall.is/vision/000002-the-alis-codex/",
+      "content_html": "<p>🎮 The ALIS Codex: Learn. Survive. Connect.</p><p>ALIS cuts the noise: the game turns experience into skill and brings it back to real life.</p><p><img src=\"https://lh3.googleusercontent.com/d/1Ut-GvaQftYuZYBP2r8zzsUvF8DkkYVMI\" alt=\"The ALIS Codex: Learn. Survive. Connect.\"></p><p><a href=\"https://fall.is/vision/000002-the-alis-codex/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-08T09:01:52+00:00"
+    },
+    {
       "id": "https://fall.is/news/n000006-alis-3-0-0-the-world-breathes/",
       "url": "https://fall.is/news/n000006-alis-3-0-0-the-world-breathes/",
       "content_html": "<p>🎮 ALIS 3.0.0 — The World Breathes</p><p>Rebuilt terrain, richer surfaces and a dynamic day-night cycle bring a new atmosphere. Sunlight and shadows follow real geographic locations, dates and local time, accompanied by the sounds of shifting wind and birdlife.</p><p><img src=\"https://lh3.googleusercontent.com/d/1n-1t0c-7aCatAIDT-NDTKNpv5fYbd23d\" alt=\"ALIS 3.0.0 — The World Breathes\"></p><p><img src=\"https://lh3.googleusercontent.com/d/1DoQFZei6xNU4Jqy0aBFh8vK1WV0B51Mw\" alt=\"ALIS 3.0.0 — The World Breathes\"></p><p><a href=\"https://fall.is/news/n000006-alis-3-0-0-the-world-breathes/\">Read more on fall.is</a></p>",
