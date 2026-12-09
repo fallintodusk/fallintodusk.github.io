@@ -5,6 +5,12 @@
   "feed_url": "https://fall.is/feeds/microblog.json",
   "items": [
     {
+      "id": "https://fall.is/core/000003-a-game-that-re/",
+      "url": "https://fall.is/core/000003-a-game-that-re/",
+      "content_html": "<p>🎮 A game that reaches the real world</p><p>We rebuild places from the grain of their ground. We recreate real-world locations, preserving their terrain and architecture.</p><p><img src=\"https://lh3.googleusercontent.com/d/1i_eSJgWcVr9Vjkyws2oVRP8YndMzyK1C\" alt=\"A game that reaches the real world\"></p><p><a href=\"https://fall.is/core/000003-a-game-that-re/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-09T10:01:48+00:00"
+    },
+    {
       "id": "https://fall.is/vision/000002-the-alis-codex/",
       "url": "https://fall.is/vision/000002-the-alis-codex/",
       "content_html": "<p>🎮 The ALIS Codex: Learn. Survive. Connect.</p><p>ALIS cuts the noise: the game turns experience into skill and brings it back to real life.</p><p><img src=\"https://lh3.googleusercontent.com/d/1Ut-GvaQftYuZYBP2r8zzsUvF8DkkYVMI\" alt=\"The ALIS Codex: Learn. Survive. Connect.\"></p><p><a href=\"https://fall.is/vision/000002-the-alis-codex/\">Read more on fall.is</a></p>",
