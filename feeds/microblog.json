@@ -5,6 +5,12 @@
   "feed_url": "https://fall.is/feeds/microblog.json",
   "items": [
     {
+      "id": "https://fall.is/team/000005-will-over-chao/",
+      "url": "https://fall.is/team/000005-will-over-chao/",
+      "content_html": "<p>🎮 Will over Chaos</p><p>We are a small, tight-knit team, bound by a systemic approach and the will to build a game that brings real benefit - useful knowledge and skills.</p><p><img src=\"https://lh3.googleusercontent.com/d/1wGnEKiYak7ZlvpTKBmaefb1XdtnKPXWs\" alt=\"Will over Chaos\"></p><p><a href=\"https://fall.is/team/000005-will-over-chao/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-11T12:00:08+00:00"
+    },
+    {
       "id": "https://fall.is/core/000004-truth-has-no-d/",
       "url": "https://fall.is/core/000004-truth-has-no-d/",
       "content_html": "<p>🎮 Truth Has No Doubles</p><p>Trust Forged in Code: Our Promise Beyond the Horizon. In contingency, critical messages carry a cryptographic signature.</p><p><img src=\"https://lh3.googleusercontent.com/d/1ouOgORXdnk2YRYZ51xhOdEVkN3wSTx-n\" alt=\"Truth Has No Doubles\"></p><p><a href=\"https://fall.is/core/000004-truth-has-no-d/\">Read more on fall.is</a></p>",
