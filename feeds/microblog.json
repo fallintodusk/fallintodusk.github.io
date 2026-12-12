@@ -5,6 +5,12 @@
   "feed_url": "https://fall.is/feeds/microblog.json",
   "items": [
     {
+      "id": "https://fall.is/tech/000006-mastering-entr/",
+      "url": "https://fall.is/tech/000006-mastering-entr/",
+      "content_html": "<p>🎮 Mastering Entropy</p><p>One of our ongoing primary goals has been to create and maintain a library of general-purpose game assets for convenient reuse. An organized project structure makes complex development faster - and, in fact, possible at all.</p><p><img src=\"https://lh3.googleusercontent.com/d/1MyO_XdO_-_IlAfDYiB_-sslWZALMlRnT\" alt=\"Mastering Entropy\"></p><p><a href=\"https://fall.is/tech/000006-mastering-entr/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-12T14:00:13+00:00"
+    },
+    {
       "id": "https://fall.is/team/000005-will-over-chao/",
       "url": "https://fall.is/team/000005-will-over-chao/",
       "content_html": "<p>🎮 Will over Chaos</p><p>We are a small, tight-knit team, bound by a systemic approach and the will to build a game that brings real benefit - useful knowledge and skills.</p><p><img src=\"https://lh3.googleusercontent.com/d/1wGnEKiYak7ZlvpTKBmaefb1XdtnKPXWs\" alt=\"Will over Chaos\"></p><p><a href=\"https://fall.is/team/000005-will-over-chao/\">Read more on fall.is</a></p>",
