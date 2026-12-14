@@ -7,6 +7,10 @@
     font-size: 1em;
   }
 
+  .hidden-links a.active {
+    color: $navigation-accent-text-color;
+  }
+
   .visible-links {
     a {
       color: $text-color;
@@ -16,12 +20,12 @@
       letter-spacing: 0.06em;
 
       &:hover {
-        color: $warning-color;
+        color: $navigation-accent-text-color;
       }
 
       // Active page indicator
       &.active {
-        color: $warning-color;
+        color: $navigation-accent-text-color;
 
         &:before {
           -webkit-transform: scaleX(1);

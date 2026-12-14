@@ -1,0 +1,8 @@
+<nav class="section-nav" aria-label="{{ include.label | escape }}" data-section-nav>
+  <ul>
+    {% for item in site.data.navigation[include.menu] %}
+    <li><a href="{{ item.url | relative_url }}"{% if item.url == page.url %} aria-current="page"{% endif %}{% if item.url contains '#' %} data-scroll-ignore{% endif %}>{{ item.title | escape }}</a></li>
+    {% endfor %}
+  </ul>
+</nav>
+<script defer src="{{ '/assets/js/section-navigation.js' | relative_url }}"></script>

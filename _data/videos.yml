@@ -1,0 +1,11 @@
+- id: trailer
+  title: ALIS 1.0.0 trailer
+  source: /assets/media/alis-trailer-loop.mp4
+  url: https://www.youtube.com/watch?v=eIJHYsPgNnM
+  caption: Trailer · real locations and ALIS footage
+
+- id: world-generation
+  title: ALIS world generation
+  source: /assets/media/alis-worldgen-loop.mp4
+  url: https://youtu.be/zZOI2uBskSA
+  caption: World generation · ALIS reconstruction

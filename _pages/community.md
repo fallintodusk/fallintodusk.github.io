@@ -2,11 +2,18 @@
 title: "Community"
 permalink: /community/
 layout: single
+classes: [section-page, section-page--hide-title]
 ---
 
-# Community
+{% include custom/section-navigation.html menu="community" label="Community" %}
 
-ALIS is built in the open. This is the main place to join the community, contribute, and follow the long-term server and governance direction.
+<section markdown="1" data-section-panel>
+
+Join the community, test the current build, or contribute to ALIS.
+{: #community }
+
+{% assign discord = site.data.channels.entries | where: 'id', 'discord' | first %}
+{% assign substack = site.data.channels.entries | where: 'id', 'substack' | first %}
 
 ## Start Here
 
@@ -14,16 +21,17 @@ Choose the path that fits what you can do today.
 
 - [Open the GitHub Start Here discussion](https://github.com/fallintodusk/alis/discussions/1){: .btn .btn--primary target="_blank" rel="noopener" }
 - [Play / Test](/play/){: .btn .btn--inverse }
-- [Join Discord](https://discord.gg/rj56ThURtT){: .btn .btn--inverse target="_blank" rel="noopener" }
-- [GitHub](https://github.com/fallintodusk/alis){: .btn .btn--inverse target="_blank" rel="noopener" }
+- [Join Discord]({{ discord.url }}){: .btn .btn--inverse target="_blank" rel="noopener" }
 
-## Follow Updates
+## Newsletter
+{: #follow-updates }
 
-Follow ALIS without depending on a social feed. Substack currently provides email delivery, and the
-newsletter also has an RSS feed. This page remains the stable project route if the provider changes.
+- [Subscribe by email]({{ substack.url }}){: .btn .btn--primary target="_blank" rel="noopener" }
+- [Newsletter RSS]({{ substack.rss }}){: .btn .btn--inverse target="_blank" rel="noopener" }
 
-- [Subscribe by email](https://alis964309.substack.com/){: .btn .btn--primary target="_blank" rel="noopener" }
-- [Newsletter RSS](https://alis964309.substack.com/feed){: .btn .btn--inverse target="_blank" rel="noopener" }
+</section>
+
+<section markdown="1" data-section-panel>
 
 ## Contribute
 
@@ -31,11 +39,15 @@ ALIS welcomes issues, reviews, and contributions. Developers, testers, artists,
 writers, translators, server operators, and survival-game players can all help.
 The contribution process and applicable terms live in the main guide.
 
-- [Good first issues](https://github.com/fallintodusk/alis/issues){: target="_blank" rel="noopener" }
+- [Browse issues](https://github.com/fallintodusk/alis/issues){: target="_blank" rel="noopener" }
 - [Contributing guide](/contributing/)
-- [The Alis Pact](/pact/)
-- [Trust](/trust/)
+
+</section>
+
+<section markdown="1" data-section-panel>
 
 ## Hosting and Governance
 
-Community-hosted dedicated servers and project governance are part of the long-term direction. Current status: [Status](/status/).
+Community-hosted dedicated servers and open project governance are [future milestones]({{ '/status/#long-term' | relative_url }}). The [ALIS Pact](/pact/) sets the commitments that guide this work.
+
+</section>

@@ -3,8 +3,27 @@
   left: 50%;
   width: calc(100vw - 2rem);
   max-width: $max-width;
-  margin: 1.75rem 0 2.25rem;
+  margin: 1.75rem 0 0.75rem;
   transform: translateX(-50%);
+}
+
+.alis-trailer-caption {
+  display: block;
+  margin-top: 0.35em;
+  font-size: $type-size-6;
+  font-weight: 600;
+}
+
+.alis-home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 0 0 2.25rem;
+
+  .btn {
+    margin-bottom: 0;
+  }
 }
 
 .alis-trailer-card a {
@@ -49,7 +68,7 @@
   margin: 0;
   padding: 0.45rem 0.7rem;
   color: $background-color;
-  background-color: rgba($text-color, 0.42);
+  background-color: rgba($text-color, 0.82);
   border: 1px solid rgba($border-color, 0.38);
   border-radius: 8px;
   box-shadow: 0 0.5rem 1.5rem rgba($text-color, 0.2);

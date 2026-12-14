@@ -1,0 +1,292 @@
+# Common covers the shared News and Pulse streams. A future specifics list can
+# give a platform its own tags, with or without the common category.
+categories:
+  common: News and Pulse
+
+networks:
+  centralized:
+    label: Centralized
+  federated:
+    label: Federated
+    open: true
+  relay:
+    label: Relay-based
+    open: true
+  blockchain:
+    label: Blockchain-based
+    open: true
+
+# List order is project priority. Keep each ID stable when changing its URL.
+entries:
+  - id: site
+    name: Website
+    url: https://fall.is/
+    description: Official game site
+    categories: [common]
+
+  - id: github
+    name: GitHub
+    url: https://github.com/fallintodusk/alis
+    description: Source code and contributions
+    categories: []
+    network: centralized
+
+  - id: discord
+    name: Discord
+    url: https://discord.gg/rj56ThURtT
+    description: Community chat
+    categories: [common]
+    network: centralized
+
+  - id: youtube
+    name: YouTube
+    url: https://www.youtube.com/@fallintodusk
+    description: Video updates
+    categories: []
+    network: centralized
+
+  - id: substack
+    name: Substack
+    url: https://alisworldreborn.substack.com/
+    rss: https://alisworldreborn.substack.com/feed
+    description: Newsletter
+    categories: [common]
+    network: centralized
+
+  - id: indiedb
+    name: IndieDB
+    url: https://www.indiedb.com/games/alis
+    description: Game listing
+    categories: [common]
+    network: centralized
+
+  - id: bluesky
+    name: Bluesky
+    url: https://bsky.app/profile/fallalis.bsky.social
+    description: Project updates
+    categories: [common]
+    network: federated
+
+  - id: mastodon
+    name: Mastodon
+    url: https://mastodon.social/@fallalis
+    description: Project updates
+    categories: [common]
+    network: federated
+
+  - id: misskey
+    name: Misskey
+    url: https://misskey.design/@alis
+    description: Project updates
+    categories: [common]
+    network: federated
+
+  - id: gamejolt
+    name: Game Jolt
+    url: https://gamejolt.com/@FallAlis
+    description: Project updates
+    categories: [common]
+    network: centralized
+
+  - id: hive
+    name: Hive
+    url: https://peakd.com/@duskalis/posts
+    description: Project updates
+    categories: [common]
+    network: blockchain
+
+  - id: steem
+    name: Steemit (Steem)
+    url: https://steemit.com/@alisworldreborn
+    description: Project updates
+    categories: [common]
+    network: blockchain
+
+  - id: pika
+    name: Pika
+    url: https://alisworldreborn.pika.page/
+    description: Development blog
+    categories: [common]
+    network: centralized
+
+  - id: checkpoint-zero
+    name: Checkpoint Zero
+    url: https://www.checkpointzero.net/games/alis-world-reborn?tab=updates
+    description: Game listing
+    categories: [common]
+    network: centralized
+
+  - id: levelport
+    name: LevelPort
+    url: https://levelport.dev/games/alis-world-reborn-01ba9908d1
+    description: Game listing
+    categories: [common]
+    network: centralized
+
+  - id: devto
+    name: DEV Community (Dev.to)
+    url: https://dev.to/alis
+    description: Technical articles
+    categories: [common]
+    network: centralized
+
+  - id: epic-developer-community
+    name: Epic Developer Community
+    url: https://forums.unrealengine.com/u/FallintoDusk/activity/topics
+    description: Forum discussions
+    categories: [common]
+    network: centralized
+
+  - id: gamedevnet
+    name: GameDev.net
+    url: https://www.gamedev.net/blogs/blog/13703-fallalis-blog/
+    description: Development blog
+    categories: [common]
+    network: centralized
+
+  - id: tigsource
+    name: TIGSource
+    url: https://forums.tigsource.com/index.php?topic=76787.0
+    description: Forum discussions
+    categories: [common]
+    network: centralized
+
+  - id: speedrun
+    name: Speedrun.com
+    url: https://www.speedrun.com/forums/talk/obj0a
+    description: Forum discussions
+    categories: [common]
+    network: centralized
+
+  - id: x
+    name: X (Twitter)
+    url: https://x.com/ALISWorldReborn
+    description: Project updates
+    categories: [common]
+    network: centralized
+
+  - id: instagram
+    name: Instagram
+    url: https://www.instagram.com/fallintodusk/
+    description: Project updates
+    categories: [common]
+    network: centralized
+
+  - id: facebook
+    name: Facebook
+    url: https://www.facebook.com/fallintodusk
+    description: Project updates
+    categories: [common]
+    network: centralized
+
+  - id: tumblr
+    name: Tumblr
+    url: https://www.tumblr.com/fallalis
+    description: Project updates
+    categories: [common]
+    network: centralized
+
+  - id: minds
+    name: Minds
+    url: https://www.minds.com/fallalis/
+    description: Project updates
+    categories: [common]
+    network: centralized
+
+  - id: nostr
+    name: Nostr
+    url: https://primal.net/p/nprofile1qqspwmrr5s929dv34erycx6f62lwupmpz0q0g9ugexymwxvj6wss2fs6cckw5
+    description: Project updates
+    categories: [common]
+    network: relay
+
+  - id: medium
+    name: Medium
+    url: https://medium.com/@fallintodusk
+    description: Development blog
+    categories: [common]
+    network: centralized
+
+  - id: microblog
+    name: Micro.blog
+    url: https://micro.blog/alisworldreborn
+    description: Project updates
+    categories: [common]
+    network: federated
+
+  - id: blurt
+    name: Blurt
+    url: https://blurt.blog/@alisworldreborn
+    description: Project updates
+    categories: [common]
+    network: blockchain
+
+  - id: peertube
+    name: PeerTube (MakerTube)
+    url: https://makertube.net/c/alis_world_reborn/videos
+    description: Video updates
+    categories: []
+    network: federated
+
+  - id: odysee
+    name: Odysee
+    url: https://odysee.com/@alisworldreborn:5
+    description: Video channel profile
+    categories: []
+    network: blockchain
+
+  - id: twitch
+    name: Twitch
+    url: https://www.twitch.tv/fallintodusk
+    description: Streaming channel
+    categories: []
+    network: centralized
+
+  - id: moddb
+    name: ModDB
+    url: https://www.moddb.com/games/alis
+    description: Game listing
+    categories: []
+    network: centralized
+
+  - id: igdb
+    name: IGDB
+    url: https://www.igdb.com/games/alis
+    description: Game listing
+    categories: []
+    network: centralized
+
+  - id: pcgamingwiki
+    name: PCGamingWiki
+    url: https://www.pcgamingwiki.com/wiki/ALIS
+    description: Game wiki entry
+    categories: []
+    network: centralized
+
+  - id: hacker-news
+    name: Hacker News
+    url: https://news.ycombinator.com/user?id=FallAlis
+    description: Forum profile
+    categories: []
+    network: centralized
+
+  - id: openstreetmap
+    name: OpenStreetMap Community
+    url: https://community.openstreetmap.org/u/FallAlis
+    description: Forum profile
+    categories: []
+    network: centralized
+
+  - id: sprig
+    name: Sprig
+    url: https://sprig.gg/u/alisworldreborn
+    description: Creator profile
+    categories: []
+    network: centralized
+
+  - id: subscribestar
+    name: SubscribeStar
+    url: https://www.subscribestar.com/fallalis
+    description: Creator profile
+    categories: []
+    network: centralized

@@ -8,10 +8,10 @@ The homepage trailer card serves two small muted H.264 preview clips from `asset
 - `alis-trailer-loop.mp4` — ALIS 1.0.0 trailer loop, 24 fps.
 - `alis-worldgen-loop.mp4` — world-generation ("Build the Game") loop, 30 fps.
 
-`assets/js/alis-trailer.js` owns the clip list and each clip's full-video link;
-`index.html` keeps the first clip as a real `<video src>` so the preview works
-without JavaScript. The card plays one clip at random, advances to the other when
-a clip ends, and offers dot controls to switch manually.
+`_data/videos.yml` owns the clips, captions, and full-video links. Jekyll renders
+the first clip for visitors without JavaScript. `assets/js/alis-trailer.js` starts
+on a random clip, advances when it ends, and updates the caption and link when a
+visitor switches clips.
 
 Encoding rules for new or re-encoded previews:
 

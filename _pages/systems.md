@@ -2,88 +2,99 @@
 title: "Systems"
 permalink: /systems/
 layout: single
+classes: [section-page, section-page--hide-title]
 ---
 
-# Systems
+{% include custom/section-navigation.html menu="systems" label="Systems" %}
 
-ALIS is built around interacting systems grounded in real-world logic. Each system is modular, tested, and documented independently. [Browse source](https://github.com/fallintodusk/alis/tree/main/Plugins){: target="_blank" rel="noopener" }.
+<section markdown="1" data-section-panel>
+
+Explore the Unreal Engine 5 C++ systems in the public ALIS source. The [plugin index](https://github.com/fallintodusk/alis/blob/main/Plugins/README.md) maps the [modular architecture](https://github.com/fallintodusk/alis/tree/main/docs/architecture) to code and documentation. See [Status]({{ '/status/' | relative_url }}) for the latest prototype release and the [component license policy]({{ '/license/' | relative_url }}) for reuse terms.
+{: #systems }
 
 ## Survival Physiology
 
-- Calories, hydration, fatigue, condition
-- Threshold states with cascading effects
-- Server-authoritative core state
+Metabolism tracks calories, hydration, fatigue, and condition. Physical activity changes energy use, and crossing vitals thresholds can affect stamina and recovery.
+
+[Vitals source and documentation](https://github.com/fallintodusk/alis/blob/main/Plugins/Gameplay/ProjectVitals/README.md)
 
 ## Inventory
 
-- Grid-based spatial packing: items occupy real space
-- Weight and volume as constraints
-- Equipment grants storage
-- Hands-only baseline when unequipped
+Items must fit in a storage grid and stay within weight and volume limits. Players can rotate items and move them between containers. Equipment adds storage beyond what the character can carry in their hands.
+
+[Inventory source and documentation](https://github.com/fallintodusk/alis/blob/main/Plugins/Features/ProjectInventory/README.md)
 
 ## Mind
 
-- Inner voice driven by player state and surroundings
-- Thought sources from vitals, environment, dialogue, and quests
-- Priority and deduplication keep it useful, not noisy
-- Guidance through awareness, not waypoints
+The player’s inner voice offers contextual hints based on vitals, inventory, nearby objects, and dialogue signals.
 
-## World
-
-- Real terrain: streets, building footprints, elevation
-- Tile-based data-driven geography
-- Spatial queries and point-of-interest management
-- Material context attached to places and objects
+[Mind source and documentation](https://github.com/fallintodusk/alis/blob/main/Plugins/Gameplay/ProjectMind/README.md)
 
 ## Dialogue
 
-- Universal data-driven dialogue for NPCs, objects, and terminals
-- Dialogue output can feed the Mind system as a thought source
+The dialogue system uses JSON trees that can be attached to characters, objects, or terminals.
+
+[Dialogue source and documentation](https://github.com/fallintodusk/alis/blob/main/Plugins/Features/ProjectDialogue/README.md)
 
 ## Interaction and Object Capabilities
 
-- Object interaction tracing and event routing
-- Capability-based objects: lockable, loot container, pickup
+The [interaction system](https://github.com/fallintodusk/alis/blob/main/Plugins/Gameplay/ProjectInteraction/README.md) finds nearby objects the player can use and passes interactions to systems such as inventory and dialogue. Doors combine reusable capabilities such as locks with the [motion system](https://github.com/fallintodusk/alis/blob/main/Plugins/Systems/ProjectMotionSystem/README.md) for hinges and sliders.
 
-## Character, Motion, and Combat
+[Object composition guide](https://github.com/fallintodusk/alis/blob/main/Plugins/Resources/ProjectObject/README.md)
 
-- Base character plugin for gameplay modes
-- Skeleton-agnostic motion primitives
-- Gameplay Ability System integration layer
-- Combat framework as a feature plugin
+## First-person character
+{: #character-motion-and-combat }
+
+The [character plugin](https://github.com/fallintodusk/alis/blob/main/Plugins/Gameplay/ProjectCharacter/README.md) handles first-person movement, input, and camera. It also hosts the character’s gameplay attributes, including those used by survival physiology.
 
 ## UI
 
-- Descriptor-driven screens
-- Per-system screens for vitals, inventory, dialogue, mind, settings, and menus
+The shared UI framework uses JSON layouts, view models, and reusable C++ components. It provides the foundation for screens such as inventory, dialogue, and vitals.
+
+[UI framework source and documentation](https://github.com/fallintodusk/alis/blob/main/Plugins/UI/ProjectUI/README.md)
+
+</section>
+
+<section markdown="1" data-section-panel>
+
+## World
+
+The world pipeline uses geographic data such as elevation, streets, and building footprints to generate areas that can stream during play.
+
+[Territory generation guide](https://github.com/fallintodusk/alis/blob/main/Plugins/World/ProjectWorld/docs/territory_generation.md)
+
+## Geographic Daylight
+
+The [daylight system](https://github.com/fallintodusk/alis/blob/main/Plugins/World/ProjectLight/README.md) uses location, date, and local time to place the sun in the scene.
+
+## Procedural surfaces, sound, and effects
+{: #procedural-surfaces-and-sound }
+
+The terrain system [generates texture patterns on the GPU](https://github.com/fallintodusk/alis/blob/main/Plugins/Resources/ProjectTexture/docs/pattern_generation.md) and reuses them at runtime. [Material recipes](https://github.com/fallintodusk/alis/blob/main/Plugins/Resources/ProjectMaterial/README.md) compile to Unreal assets in the editor. Data drives [ambient sound](https://github.com/fallintodusk/alis/blob/main/Plugins/Systems/ProjectSoundSystem/README.md), such as wind and bird calls, and [ambient visual effects](https://github.com/fallintodusk/alis/blob/main/Plugins/Systems/ProjectVFXSystem/README.md).
 
 ## Data Architecture
 
-- JSON-driven definitions and layouts for many iteration paths
-- Asset sync and definition generation
-- Placement propagation into scene objects
-- Universal generators instead of plugin-by-plugin custom authoring pipelines
+The [data authoring guides](https://github.com/fallintodusk/alis/tree/main/docs/data) explain how ALIS uses text files for tuning and configuration, and how source data relates to generated Unreal assets.
+
+</section>
+
+<section markdown="1" data-section-panel>
 
 ## Loading
 
-- Six-phase content loading after boot
-- Resolve, mount, preload, activate, travel, warmup
-- Separate boot orchestration for plugin code before engine UI exists
+The [boot orchestrator](https://github.com/fallintodusk/alis/blob/main/Plugins/Boot/Orchestrator/README.md) activates plugins during startup. The [loading service](https://github.com/fallintodusk/alis/blob/main/Plugins/Systems/ProjectLoading/README.md) resolves the requested experience, loads its content, and tracks progress.
 
 ## Build and Delivery
 
-- Public scripts package Win64 release builds through Unreal Automation Tool.
-- Release signing generates `SHA256SUMS.txt` and a detached signature.
-- Verification checks the public-key fingerprint, detached signature, and listed asset hashes.
-- Separate client and server build targets exist in source.
+Public scripts package Windows releases. See [Play]({{ '/play/#build-with-alis' | relative_url }}) for developer setup and [Trust]({{ '/trust/' | relative_url }}) for release verification.
 
-## Multiplayer
+## Multiplayer groundwork
+{: #multiplayer }
 
-- Online play framework with dedicated server support
-- Server-authoritative component replication
-- Headless server builds are part of the target layout
+The public prototype is single-player. The source includes a [dedicated-server build target](https://github.com/fallintodusk/alis/blob/main/Source/AlisServer.Target.cs). Supported multiplayer and community hosting are [future milestones]({{ '/status/#long-term' | relative_url }}).
 
 ## Save and Settings
 
-- Game state persistence
-- Typed player settings consumed by gameplay and UI
+The [save system](https://github.com/fallintodusk/alis/blob/main/Plugins/Systems/ProjectSave/README.md) stores player profiles and feature data such as inventory. The [settings UI](https://github.com/fallintodusk/alis/blob/main/Plugins/UI/ProjectSettingsUI/README.md) provides screens for graphics, audio, and gameplay controls.
+
+</section>

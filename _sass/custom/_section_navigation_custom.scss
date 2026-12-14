@@ -1,0 +1,68 @@
+.section-page .page__title {
+  font-size: $h-size-1;
+  font-weight: bold;
+  line-height: 1.2;
+  text-align: start;
+}
+
+.section-page--hide-title .page__title:not(:focus-within) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.section-page .section-nav {
+  margin-bottom: 1.25rem;
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.65rem;
+    margin: 0;
+    padding: 0;
+    border-bottom: 1px solid $border-color;
+    list-style: none;
+  }
+
+  li {
+    margin: 0;
+  }
+
+  a {
+    display: block;
+    padding: 0.45rem 0.4rem;
+    border-bottom: 2px solid transparent;
+    color: $muted-text-color;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover,
+    &[aria-current],
+    &[aria-selected="true"] {
+      border-bottom-color: $warning-color;
+      color: $text-color;
+      text-decoration: none;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $warning-color;
+      outline-offset: -2px;
+    }
+  }
+}
+
+.section-page .page__content h2[id] {
+  scroll-margin-top: 1rem;
+}
+
+.section-page [data-section-panel][hidden] {
+  display: none;
+}
+
+.section-page [data-section-panel] > :first-child {
+  margin-top: 0;
+}

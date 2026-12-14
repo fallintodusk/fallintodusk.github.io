@@ -1,0 +1,80 @@
+const assert = require('node:assert/strict');
+const test = require('node:test');
+const { chromium } = require('playwright');
+
+const site = new URL(process.env.ALIS_SITE_URL || 'http://127.0.0.1:4000');
+
+function luminance(color) {
+  const [red, green, blue] = color.match(/\d+/g).slice(0, 3).map((value) => {
+    const channel = Number(value) / 255;
+    return channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4;
+  });
+  return red * 0.2126 + green * 0.7152 + blue * 0.0722;
+}
+
+test('homepage review checks on a running Jekyll site', async (t) => {
+  const browser = await chromium.launch();
+  t.after(() => browser.close());
+
+  async function openHome(options = {}) {
+    const context = await browser.newContext(options);
+    await context.route('**/*', (route) => new URL(route.request().url()).origin === site.origin
+      ? route.continue()
+      : route.abort());
+    const page = await context.newPage();
+    const analytics = [];
+    page.on('request', (request) => {
+      const { hostname } = new URL(request.url());
+      if (/(^|\.)(googletagmanager|google-analytics)\.com$/.test(hostname)) analytics.push(hostname);
+    });
+    assert.equal((await page.goto(site.href)).status(), 200);
+    return { page, context, analytics };
+  }
+
+  await t.test('has no analytics requests and presents accessible footer links', async () => {
+    const { page, context, analytics } = await openHome();
+    const colors = await page.locator('.footer-policy-links a, .page__footer-copyright a').evaluateAll((links) => (
+      links.map((link) => ({
+        text: link.textContent,
+        foreground: getComputedStyle(link).color,
+        background: getComputedStyle(link.closest('.page__footer')).backgroundColor,
+      }))
+    ));
+    assert.ok(colors.length > 0);
+    for (const { text, foreground, background } of colors) {
+      const [dark, light] = [luminance(foreground), luminance(background)].sort((a, b) => a - b);
+      assert.ok((light + 0.05) / (dark + 0.05) >= 4.5, text);
+    }
+    assert.deepEqual(analytics, []);
+    await context.close();
+  });
+
+  await t.test('keeps captions and links with the selected clip', async () => {
+    const { page, context } = await openHome({ viewport: { width: 320, height: 844 } });
+    const caption = page.locator('[data-trailer-caption]');
+    const trailer = page.locator('.alis-trailer-card a');
+    const video = page.locator('.alis-trailer-video');
+    await page.getByRole('button', { name: /ALIS 1\.0\.0 trailer/ }).click();
+    assert.match(await caption.textContent(), /real locations and ALIS footage/);
+    assert.match(await trailer.getAttribute('href'), /eIJHYsPgNnM/);
+    const description = await caption.boundingBox();
+    const controls = await page.locator('.alis-trailer-dots').boundingBox();
+    assert.ok(description.y + description.height <= controls.y);
+    await video.dispatchEvent('ended');
+    assert.match(await caption.textContent(), /ALIS reconstruction/);
+    assert.match(await trailer.getAttribute('href'), /zZOI2uBskSA/);
+    assert.equal(await page.getByRole('link', { name: 'Play ALIS', exact: true }).getAttribute('href'), '/play/');
+    assert.equal(await page.getByRole('link', { name: 'Explore the systems', exact: true }).getAttribute('href'), '/systems/');
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+    await context.close();
+  });
+
+  await t.test('renders the default caption and both actions without JavaScript', async () => {
+    const { page, context } = await openHome({ javaScriptEnabled: false });
+    assert.match(await page.locator('[data-trailer-caption]').textContent({ timeout: 1000 }), /real locations and ALIS footage/);
+    assert.equal(await page.locator('.alis-trailer-video').getAttribute('src'), '/assets/media/alis-trailer-loop.mp4');
+    assert.equal(await page.getByRole('link', { name: 'Play ALIS', exact: true }).isVisible(), true);
+    assert.equal(await page.getByRole('link', { name: 'Explore the systems', exact: true }).isVisible(), true);
+    await context.close();
+  });
+});

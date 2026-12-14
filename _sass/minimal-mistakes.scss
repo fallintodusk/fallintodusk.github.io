@@ -37,7 +37,10 @@
 @import "minimal-mistakes/print";
 
 /* Custom */
+$navigation-accent-text-color: mix($text-color, $warning-color, 50%);
 @import "custom/_page_custom.scss";
 @import "custom/_navigation_custom.scss";
 @import "custom/_footer_custom.scss";
 @import "custom/_trailer_custom.scss";
+@import "custom/_section_navigation_custom.scss";
+@import "custom/_channels_custom.scss";

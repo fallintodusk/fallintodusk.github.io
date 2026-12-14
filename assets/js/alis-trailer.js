@@ -4,8 +4,8 @@
  * index.html keeps the first clip as a real src and loops it, so the preview
  * still works without JavaScript. This script takes playback ownership on load:
  * it stops the loop, picks a random starting clip, advances on each "ended",
- * keeps the card link in step with the active clip, and reveals the dot
- * controls. The item list is the only owner of the clips and their links.
+ * keeps the card link and caption in step with the active clip, and reveals
+ * the dot controls.
  */
 (function () {
   var video = document.querySelector(".alis-trailer-video");
@@ -15,23 +15,16 @@
 
   var card = document.querySelector(".alis-trailer-card");
   var link = card ? card.querySelector("a") : null;
+  var caption = document.querySelector("[data-trailer-caption]");
   var dotsWrap = card ? card.querySelector(".alis-trailer-dots") : null;
   var dots = dotsWrap
     ? Array.prototype.slice.call(dotsWrap.querySelectorAll(".alis-trailer-dot"))
     : [];
 
-  var items = [
-    {
-      src: "/assets/media/alis-trailer-loop.mp4",
-      href: "https://www.youtube.com/watch?v=eIJHYsPgNnM",
-      label: "Watch ALIS 1.0.0 trailer on YouTube"
-    },
-    {
-      src: "/assets/media/alis-worldgen-loop.mp4",
-      href: "https://youtu.be/zZOI2uBskSA",
-      label: "Watch the ALIS world generation video on YouTube"
-    }
-  ];
+  var items = dots.map(function (dot) { return dot.dataset; });
+  if (!items.length) {
+    return;
+  }
 
   var current = 0;
 
@@ -56,6 +49,9 @@
     if (link) {
       link.setAttribute("href", item.href);
       link.setAttribute("aria-label", item.label);
+    }
+    if (caption) {
+      caption.textContent = item.caption;
     }
 
     dots.forEach(function (dot) {

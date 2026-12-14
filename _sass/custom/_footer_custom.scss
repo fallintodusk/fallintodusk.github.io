@@ -6,11 +6,11 @@
   text-transform: uppercase;
 
   a {
-    color: $warning-color;
+    color: $navigation-accent-text-color;
     text-decoration: none;
     font-weight: 600;
     &:hover {
-      color: mix(#000, $warning-color, 20%);
+      color: mix($text-color, $navigation-accent-text-color, 20%);
     }
   }
 
@@ -22,11 +22,11 @@
 
 .page__footer-copyright {
   a {
-    color: $warning-color;
+    color: $navigation-accent-text-color;
     font-weight: 600;
     text-decoration: none;
     &:hover {
-      color: mix(#000, $warning-color, 20%);
+      color: mix($text-color, $navigation-accent-text-color, 20%);
     }
   }
 }

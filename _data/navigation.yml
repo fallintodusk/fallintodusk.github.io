@@ -18,3 +18,59 @@ main:
   #   url: /collection-archive/
   # - title: "Sitemap"
   #   url: /sitemap/
+
+play:
+  - title: Download
+    url: /play/
+  - title: Build
+    url: /play/#build-with-alis
+  - title: Resources
+    url: /play/#related
+
+vision:
+  - title: Overview
+    url: /vision/
+  - title: Real places
+    url: /vision/#place
+  - title: Principles
+    url: /vision/#trust
+  - title: Current reality
+    url: /vision/#current-reality
+
+systems:
+  - title: Gameplay
+    url: /systems/
+  - title: World & content
+    url: /systems/#world
+  - title: Engine & delivery
+    url: /systems/#loading
+
+community:
+  - title: Overview
+    url: /community/
+  - title: Official channels
+    url: /community/channels/
+  - title: Contribute
+    url: /community/#contribute
+  - title: Governance
+    url: /community/#hosting-and-governance
+
+status:
+  - title: Latest release
+    url: /status/
+  - title: Implemented
+    url: /status/#built
+  - title: In development
+    url: /status/#in-progress
+  - title: Future milestones
+    url: /status/#long-term
+
+trust:
+  - title: Release verification
+    url: /trust/
+  - title: Signed messages
+    url: /trust/#signed-project-messages
+  - title: Source & evidence
+    url: /trust/#public-source
+  - title: Commitments
+    url: /trust/#project-commitments

@@ -2,53 +2,66 @@
 title: "Trust"
 permalink: /trust/
 layout: single
+classes: [section-page, section-page--hide-title]
 ---
 
-# Trust
+{% include custom/section-navigation.html menu="trust" label="Trust" %}
+{% assign signing_fingerprint = '3B98 85F0 C2D8 D927 C27F AB58 F61A 5300 34CF B5E7' %}
 
-How to verify what ALIS claims.
+<section markdown="1" data-section-panel>
 
-## Public Source
-
-- Public source code
-- Architecture and systems documentation
-- Mirror-friendly source publication
+Verify an ALIS release or a signed project message.
+{: #trust }
 
 ## Release Verification
 
-Packaged ALIS releases authenticate `SHA256SUMS.txt` with a detached signature.
-The manifest covers the release payload, bundled public key, install guide, and
-verification helpers.
-
-- Confirm the bundled key against the fingerprint published below.
-- Run the bundled `VERIFY_RELEASE.bat`, or verify the detached signature and
-  listed SHA-256 hashes manually.
-
-## Signed Project Messages
-
-The same signing identity may authenticate important project messages published
-through different channels. A valid signature proves control of the signing key;
-always confirm the exact fingerprint and message bytes.
+Match your release’s signing key to the fingerprint below. Then use the verification steps and files on the same build’s [GitHub release page](https://github.com/fallintodusk/alis/releases) to check the signature and confirm that the files match the signed checksums.
 
 ## Public Key
 
 Fingerprint:
 
-`3B98 85F0 C2D8 D927 C27F AB58 F61A 5300 34CF B5E7`
+`{{ signing_fingerprint }}`
 
 Download:
 
-- [keys.openpgp.org](https://keys.openpgp.org)
+- [Download this key from keys.openpgp.org](https://keys.openpgp.org/vks/v1/by-fingerprint/{{ signing_fingerprint | remove: ' ' }})
 - [Direct from fall.is](/assets/security/public-key.asc){: type="application/pgp-keys" }
 
 Always check the fingerprint before trusting a downloaded key.
 
+</section>
+
+<section markdown="1" data-section-panel>
+
+## Signed Project Messages
+
+The same signing identity may authenticate important project messages published
+through different channels. A valid signature proves control of the signing key;
+always confirm the exact [key fingerprint](#public-key){: data-scroll-ignore="true" } and message bytes.
+
+See the [official ALIS channels]({{ '/community/channels/' | relative_url }}) for current project accounts.
+
+</section>
+
+<section markdown="1" data-section-panel>
+
+## Public Source
+
+- [ALIS source repository](https://github.com/fallintodusk/alis)
+- [Architecture documentation](https://github.com/fallintodusk/alis/tree/main/docs/architecture)
+
 ## License and Provenance
 
-The main game repository owns the operative policy for code, tools, assets,
-data, generated artifacts, contributions, and third-party exclusions.
+See the [ALIS Component License Policy](/license/) for reuse and provenance.
 
-- [ALIS Component License Policy](/license/)
+## Public Evidence
+
+- [Development status]({{ '/status/' | relative_url }}) and [system documentation]({{ '/systems/' | relative_url }})
+
+</section>
+
+<section markdown="1" data-section-panel>
 
 ## Project Commitments
 
@@ -64,8 +77,4 @@ Read the full policies:
 - [Contributing](/contributing/)
 - [Trademarks](/trademarks/)
 
-## Public Evidence
-
-- Code, architecture docs, and build and verification workflows
-- Contribution and policy documents
-- Current development status and system boundaries
+</section>
