@@ -1,6 +1,6 @@
 # ALIS Privacy Policy
 
-**Last updated:** 2026-08-25
+**Last updated:** 2026-12-14
 
 ALIS is an open-source game project. It publishes its own announcements to a number of public
 platforms, using platform-supported APIs where configured and operator-controlled publishing
@@ -35,6 +35,8 @@ platform providers necessarily receive the technical request data needed to do t
 address and browser user-agent when your browser asks for a page or an embedded file, for example
 — under their own privacy terms, which ALIS does not control. Some ALIS pages embed third-party
 content such as files hosted on Google Drive, served by that provider directly to your browser.
+fall.is uses [Cloudflare Web Analytics](https://developers.cloudflare.com/speed/observatory/rum-beacon/)
+to measure site performance, such as page load times, without analytics cookies.
 
 ## Why we process it
 
@@ -63,15 +65,15 @@ ALIS does not sell or rent data, and discloses nothing for advertising.
 
 Publishing sends ALIS's own content and its own account identifier to the platform being
 published to — that is what publishing is — and that content is, by design, public there
-afterwards. Beyond that, service providers receive only the limited data required to host the
-site, deliver embedded content, carry email, or operate a platform integration.
+afterwards. Beyond that, service providers receive limited data for site hosting and performance
+measurement, embedded content, email, and platform integrations.
 
 ## Data deletion requests
 
 Apart from information people voluntarily send us, ALIS does not intentionally hold personal data
 about visitors or followers. If you believe
 an ALIS integration holds data relating to you, or you want ALIS-published content concerning you
-removed, see **[Data deletion](/data-deletion/)** — or email **fallintodusk@proton.me** directly.
+removed, see **[Data deletion](/data-deletion/)** — or email <!--email_off-->**<fallintodusk@proton.me>**<!--/email_off--> directly.
 Requests are answered within 30 days.
 
 ## Platform integrations
@@ -97,4 +99,4 @@ Material changes appear on this page with a new "Last updated" date.
 
 ## Contact
 
-**fallintodusk@proton.me**
+**<!--email_off--><fallintodusk@proton.me><!--/email_off-->**

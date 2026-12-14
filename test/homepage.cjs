@@ -22,17 +22,35 @@ test('homepage review checks on a running Jekyll site', async (t) => {
       ? route.continue()
       : route.abort());
     const page = await context.newPage();
-    const analytics = [];
-    page.on('request', (request) => {
-      const { hostname } = new URL(request.url());
-      if (/(^|\.)(googletagmanager|google-analytics)\.com$/.test(hostname)) analytics.push(hostname);
-    });
     assert.equal((await page.goto(site.href)).status(), 200);
-    return { page, context, analytics };
+    return { page, context };
   }
 
-  await t.test('has no analytics requests and presents accessible footer links', async () => {
-    const { page, context, analytics } = await openHome();
+  await t.test('avoids Google Analytics, ad trackers, and tracking cookies', async () => {
+    const context = await browser.newContext();
+    try {
+      const trackingRequests = [];
+      const trackingHosts = /(^|\.)(google-analytics\.com|googletagmanager\.com|doubleclick\.net|googleadservices\.com|googlesyndication\.com)$/;
+      const trackingCookies = /^(_ga($|_)|_gid$|_gat($|_)|_gac_|_gcl_|_fb[cp]$|IDE$|test_cookie$)/;
+      context.on('request', (request) => {
+        const { hostname, pathname } = new URL(request.url());
+        const metaPixel = hostname === 'connect.facebook.net' && pathname.endsWith('/fbevents.js')
+          || hostname === 'www.facebook.com' && /^\/tr\/?$/.test(pathname);
+        if (trackingHosts.test(hostname) || metaPixel) trackingRequests.push(hostname + pathname);
+      });
+
+      const page = await context.newPage();
+      assert.equal((await page.goto(site.href)).status(), 200);
+      const cookieNames = (await context.cookies()).map(({ name }) => name);
+      assert.deepEqual(trackingRequests, [], 'Tracking requests');
+      assert.deepEqual(cookieNames.filter((name) => trackingCookies.test(name)), [], 'Tracking cookies');
+    } finally {
+      await context.close();
+    }
+  });
+
+  await t.test('presents accessible footer links', async () => {
+    const { page, context } = await openHome();
     const colors = await page.locator('.footer-policy-links a, .page__footer-copyright a').evaluateAll((links) => (
       links.map((link) => ({
         text: link.textContent,
@@ -45,7 +63,6 @@ test('homepage review checks on a running Jekyll site', async (t) => {
       const [dark, light] = [luminance(foreground), luminance(background)].sort((a, b) => a - b);
       assert.ok((light + 0.05) / (dark + 0.05) >= 4.5, text);
     }
-    assert.deepEqual(analytics, []);
     await context.close();
   });
 

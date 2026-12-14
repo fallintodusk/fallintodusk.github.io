@@ -50,6 +50,24 @@ test('main section navigation on a running Jekyll site', async (t) => {
     await page.context().close();
   });
 
+  await t.test('gives each canonical tag a unique archive anchor', async () => {
+    const page = await createPage(false);
+    try {
+      assert.equal((await page.goto(url('/tags/'))).status(), 200);
+      const tags = await page.locator('section.taxonomy__section').evaluateAll((sections) => (
+        sections.map((section) => ({ id: section.id, tag: section.querySelector('h2').textContent.trim() }))
+      ));
+      assert.ok(tags.length > 0);
+      assert.equal(new Set(tags.map(({ id }) => id)).size, tags.length, 'Duplicate tag archive anchors');
+      for (const { id, tag } of tags) {
+        assert.match(tag, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+        assert.equal(id, tag);
+      }
+    } finally {
+      await page.context().close();
+    }
+  });
+
   await t.test('switches panels with the keyboard, restores history, and opens old deep links', async () => {
     const page = await createPage(true);
     await page.goto(url('/play/'));

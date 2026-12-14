@@ -6,7 +6,7 @@ nothing held about an individual.
 
 ## Asking ALIS to delete data
 
-Email **fallintodusk@proton.me** and include:
+Email <!--email_off-->**<fallintodusk@proton.me>**<!--/email_off--> and include:
 
 - which platform and account the request concerns;
 - a link to the relevant post or content, if there is one.
