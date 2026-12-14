@@ -5,6 +5,12 @@
   "feed_url": "https://fall.is/feeds/microblog.json",
   "items": [
     {
+      "id": "https://fall.is/tech/000008-mastering-entr/",
+      "url": "https://fall.is/tech/000008-mastering-entr/",
+      "content_html": "<p>🎮 Mastering Entropy: Strata</p><p>Elements is the place for seamless, universal materials that are reused many times and applied to any static objects. They do not need the object’s UV unwrap - they use world-space coordinates.</p><p><img src=\"https://lh3.googleusercontent.com/d/1aBoiINFS5hjHlqcigLGXgbvp7Om762Q6\" alt=\"Mastering Entropy: Strata\"></p><p><a href=\"https://fall.is/tech/000008-mastering-entr/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-14T17:00:07+00:00"
+    },
+    {
       "id": "https://fall.is/tech/000007-mastering-entr/",
       "url": "https://fall.is/tech/000007-mastering-entr/",
       "content_html": "<p>🎮 Mastering Entropy: Frame - Essence - Grain</p><p>The Mesh, Material, and Texture folders are base resources. We separate them from Objects and Elements, which contain more complex game entities built on top of these bases.</p><p><img src=\"https://lh3.googleusercontent.com/d/1_7J8Q2Y4qnUxCx-rSxre-sBmuNCWqvr-\" alt=\"Mastering Entropy: Frame - Essence - Grain\"></p><p><a href=\"https://fall.is/tech/000007-mastering-entr/\">Read more on fall.is</a></p>",
