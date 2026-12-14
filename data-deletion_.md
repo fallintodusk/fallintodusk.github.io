@@ -1,8 +1,8 @@
 ---
 title: "Data deletion"
 permalink: /data-deletion/
-layout: single
+layout: default
 ---
 
 {% capture content %}{% include_relative DATA_DELETION.md %}{% endcapture %}
-{{ content | markdownify }}
+{% include custom/document-page.html markdown=content %}

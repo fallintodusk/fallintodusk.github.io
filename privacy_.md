@@ -1,8 +1,8 @@
 ---
 title: "Privacy Policy"
 permalink: /privacy/
-layout: single
+layout: default
 ---
 
 {% capture content %}{% include_relative PRIVACY.md %}{% endcapture %}
-{{ content | markdownify }}
+{% include custom/document-page.html markdown=content %}

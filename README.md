@@ -1,11 +1,7 @@
 # site
 This is the official site of the FallIntoDusk / Alis project
 
-Official channel URLs live in `_data/channels.yml`. The `footer.channels` list
-in `_config.yml` selects channel IDs and supplies their footer labels and icons.
-
-Use a YAML list for post tags. Reuse existing tag names and use lowercase,
-hyphenated words for new names to keep tag archive anchors stable.
+[Site documentation](docs/) covers public navigation, page structure, and acceptance.
 
 ## Homepage preview media
 

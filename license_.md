@@ -1,8 +1,8 @@
 ---
 title: "License"
 permalink: /license/
-layout: single
+layout: default
 ---
 
 {% capture content %}{% include_relative LICENSE %}{% endcapture %}
-{{ content | markdownify }}
+{% include custom/document-page.html markdown=content %}

@@ -1,8 +1,8 @@
 ---
 title: "Trademarks"
 permalink: /trademarks/
-layout: single
+layout: default
 ---
 
 {% capture content %}{% include_relative TRADEMARKS.md %}{% endcapture %}
-{{ content | markdownify }}
+{% include custom/document-page.html markdown=content %}

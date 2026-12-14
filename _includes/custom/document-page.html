@@ -1,0 +1,10 @@
+<div id="main" role="main">
+  <article class="page" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="{{ page.title | escape }}">
+    <div id="page-title" class="page__inner-wrap">
+      <section class="page__content" itemprop="text">
+        {{ include.markdown | markdownify }}
+      </section>
+    </div>
+  </article>
+</div>

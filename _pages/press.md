@@ -1,9 +1,10 @@
 ---
 title: "Press"
 permalink: /press/
-layout: single
+layout: default
 ---
 
+{% capture document %}
 # Press
 
 ## Facts
@@ -39,3 +40,5 @@ ALIS is building an open-source survival world in Unreal Engine 5. The single-pl
 - **Fallback** -- <!--email_off--><fallintodusk@proton.me><!--/email_off-->
 
 Both are project-level Proton addresses, not personal mailboxes. Use the press address as the canonical channel; the fallback is for cases when the press address is unreachable.
+{% endcapture %}
+{% include custom/document-page.html markdown=document %}

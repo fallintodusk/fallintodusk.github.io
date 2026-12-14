@@ -1,8 +1,8 @@
 ---
 title: "Contributing"
 permalink: /contributing/
-layout: single
+layout: default
 ---
 
 {% capture content %}{% include_relative CONTRIBUTING.md %}{% endcapture %}
-{{ content | markdownify }}
+{% include custom/document-page.html markdown=content %}

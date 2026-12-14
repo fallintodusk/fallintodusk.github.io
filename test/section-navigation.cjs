@@ -68,6 +68,31 @@ test('main section navigation on a running Jekyll site', async (t) => {
     }
   });
 
+  await t.test('renders one document heading at every footer policy destination', async () => {
+    const page = await createPage(false);
+    try {
+      await page.setViewportSize({ width: 320, height: 780 });
+      await page.goto(site.href);
+      const policies = page.getByRole('navigation', { name: 'Footer policies' });
+      assert.ok(await policies.evaluate((nav) => Array.from(nav.querySelectorAll('a')).every((link) => {
+        const { left, right } = link.getBoundingClientRect();
+        return left >= 0 && right <= innerWidth;
+      })));
+      const links = await page.locator('.footer-policy-links a, .page__footer-copyright a')
+        .evaluateAll((anchors) => anchors.map((anchor) => anchor.href));
+      assert.equal(links.length, 6);
+      for (const address of [...links, url('/data-deletion/')]) {
+        assert.equal((await page.goto(address)).status(), 200, address);
+        assert.ok(await page.title(), address);
+        assert.equal(await page.locator('#main h1').count(), 1, address);
+        assert.ok(await page.locator('.page__content h1').isVisible(), address);
+        assert.equal(await page.locator('#page-title').count(), 1, address);
+      }
+    } finally {
+      await page.context().close();
+    }
+  });
+
   await t.test('switches panels with the keyboard, restores history, and opens old deep links', async () => {
     const page = await createPage(true);
     await page.goto(url('/play/'));

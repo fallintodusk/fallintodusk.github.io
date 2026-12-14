@@ -1,8 +1,8 @@
 ---
 title: "Pact"
 permalink: /pact/
-layout: single
+layout: default
 ---
 
 {% capture content %}{% include_relative ALIS_PACT.md %}{% endcapture %}
-{{ content | markdownify }}
+{% include custom/document-page.html markdown=content %}
