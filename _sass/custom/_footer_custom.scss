@@ -20,6 +20,11 @@
   }
 }
 
+// The theme renders its stock Follow row immediately after the custom footer.
+.page__footer-follow--catalog + .page__footer-follow {
+  display: none;
+}
+
 .page__footer-copyright {
   a {
     color: $navigation-accent-text-color;

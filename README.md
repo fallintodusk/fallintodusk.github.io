@@ -1,6 +1,9 @@
 # site
 This is the official site of the FallIntoDusk / Alis project
 
+Official channel URLs live in `_data/channels.yml`. The `footer.channels` list
+in `_config.yml` selects channel IDs and supplies their footer labels and icons.
+
 ## Homepage preview media
 
 The homepage trailer card serves two small muted H.264 preview clips from `assets/media/`:

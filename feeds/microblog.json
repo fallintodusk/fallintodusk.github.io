@@ -1,0 +1,76 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "ALIS — World Reborn",
+  "home_page_url": "https://fall.is/",
+  "feed_url": "https://fall.is/feeds/microblog.json",
+  "items": [
+    {
+      "id": "https://fall.is/tech/000007-mastering-entr/",
+      "url": "https://fall.is/tech/000007-mastering-entr/",
+      "content_html": "<p>🎮 Mastering Entropy: Frame - Essence - Grain</p><p>The Mesh, Material, and Texture folders are base resources. We separate them from Objects and Elements, which contain more complex game entities built on top of these bases.</p><p><img src=\"https://lh3.googleusercontent.com/d/1_7J8Q2Y4qnUxCx-rSxre-sBmuNCWqvr-\" alt=\"Mastering Entropy: Frame - Essence - Grain\"></p><p><a href=\"https://fall.is/tech/000007-mastering-entr/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-13T15:00:06+00:00"
+    },
+    {
+      "id": "https://fall.is/tech/000006-mastering-entr/",
+      "url": "https://fall.is/tech/000006-mastering-entr/",
+      "content_html": "<p>🎮 Mastering Entropy</p><p>One of our ongoing primary goals has been to create and maintain a library of general-purpose game assets for convenient reuse. An organized project structure makes complex development faster - and, in fact, possible at all.</p><p><img src=\"https://lh3.googleusercontent.com/d/1MyO_XdO_-_IlAfDYiB_-sslWZALMlRnT\" alt=\"Mastering Entropy\"></p><p><a href=\"https://fall.is/tech/000006-mastering-entr/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-12T14:00:13+00:00"
+    },
+    {
+      "id": "https://fall.is/team/000005-will-over-chao/",
+      "url": "https://fall.is/team/000005-will-over-chao/",
+      "content_html": "<p>🎮 Will over Chaos</p><p>We are a small, tight-knit team, bound by a systemic approach and the will to build a game that brings real benefit - useful knowledge and skills.</p><p><img src=\"https://lh3.googleusercontent.com/d/1wGnEKiYak7ZlvpTKBmaefb1XdtnKPXWs\" alt=\"Will over Chaos\"></p><p><a href=\"https://fall.is/team/000005-will-over-chao/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-11T12:00:08+00:00"
+    },
+    {
+      "id": "https://fall.is/core/000004-truth-has-no-d/",
+      "url": "https://fall.is/core/000004-truth-has-no-d/",
+      "content_html": "<p>🎮 Truth Has No Doubles</p><p>Trust Forged in Code: Our Promise Beyond the Horizon. In contingency, critical messages carry a cryptographic signature.</p><p><img src=\"https://lh3.googleusercontent.com/d/1ouOgORXdnk2YRYZ51xhOdEVkN3wSTx-n\" alt=\"Truth Has No Doubles\"></p><p><a href=\"https://fall.is/core/000004-truth-has-no-d/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-10T11:03:06+00:00"
+    },
+    {
+      "id": "https://fall.is/core/000003-a-game-that-re/",
+      "url": "https://fall.is/core/000003-a-game-that-re/",
+      "content_html": "<p>🎮 A game that reaches the real world</p><p>We rebuild places from the grain of their ground. We recreate real-world locations, preserving their terrain and architecture.</p><p><img src=\"https://lh3.googleusercontent.com/d/1i_eSJgWcVr9Vjkyws2oVRP8YndMzyK1C\" alt=\"A game that reaches the real world\"></p><p><a href=\"https://fall.is/core/000003-a-game-that-re/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-09T10:01:48+00:00"
+    },
+    {
+      "id": "https://fall.is/vision/000002-the-alis-codex/",
+      "url": "https://fall.is/vision/000002-the-alis-codex/",
+      "content_html": "<p>🎮 The ALIS Codex: Learn. Survive. Connect.</p><p>ALIS cuts the noise: the game turns experience into skill and brings it back to real life.</p><p><img src=\"https://lh3.googleusercontent.com/d/1Ut-GvaQftYuZYBP2r8zzsUvF8DkkYVMI\" alt=\"The ALIS Codex: Learn. Survive. Connect.\"></p><p><a href=\"https://fall.is/vision/000002-the-alis-codex/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-08T09:01:52+00:00"
+    },
+    {
+      "id": "https://fall.is/news/n000006-alis-3-0-0-the-world-breathes/",
+      "url": "https://fall.is/news/n000006-alis-3-0-0-the-world-breathes/",
+      "content_html": "<p>🎮 ALIS 3.0.0 — The World Breathes</p><p>Rebuilt terrain, richer surfaces and a dynamic day-night cycle bring a new atmosphere. Sunlight and shadows follow real geographic locations, dates and local time, accompanied by the sounds of shifting wind and birdlife.</p><p><img src=\"https://lh3.googleusercontent.com/d/1n-1t0c-7aCatAIDT-NDTKNpv5fYbd23d\" alt=\"ALIS 3.0.0 — The World Breathes\"></p><p><img src=\"https://lh3.googleusercontent.com/d/1DoQFZei6xNU4Jqy0aBFh8vK1WV0B51Mw\" alt=\"ALIS 3.0.0 — The World Breathes\"></p><p><a href=\"https://fall.is/news/n000006-alis-3-0-0-the-world-breathes/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-07T06:57:47+00:00"
+    },
+    {
+      "id": "https://fall.is/news/n000005-build-the-game/",
+      "url": "https://fall.is/news/n000005-build-the-game/",
+      "content_html": "<p>🎮 Use one pipeline for many cities and world extensions: playable, deterministic, open source.</p><p>Watch https://youtu.be/zZOI2uBskSA</p><p><img src=\"https://lh3.googleusercontent.com/d/1SDKkZIoQhLVSs1YHzlred9N1EDHo_CrB\" alt=\"Build the Game\"></p><p><a href=\"https://fall.is/news/n000005-build-the-game/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-05T10:00:21+00:00"
+    },
+    {
+      "id": "https://fall.is/news/n000004-alis-2-0-0-world-reborn/",
+      "url": "https://fall.is/news/n000004-alis-2-0-0-world-reborn/",
+      "content_html": "<p>🎮 Explore real cities in ALIS — play release 2.0.0</p><p>For players:</p><p><img src=\"https://lh3.googleusercontent.com/d/1jnu-7iSAA9KZ0mQt5BqFwAL_tC2UgXhr\" alt=\"Explore real cities in ALIS — play release 2.0.0\"></p><p><a href=\"https://fall.is/news/n000004-alis-2-0-0-world-reborn/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-04T09:01:23+00:00"
+    },
+    {
+      "id": "https://fall.is/news/n000001-json-pipeline/",
+      "url": "https://fall.is/news/n000001-json-pipeline/",
+      "content_html": "<p>Free open-source UE5 content automation: JSON to DataAssets to live editor updates</p><p>A free, open-source Unreal Engine 5 editor toolchain is available for developers working on data-heavy projects.</p><p><img src=\"https://lh3.googleusercontent.com/d/1HpqPQKF4KFShnHcbJCtgtI0S4883m-yJ\" alt=\"Free open-source UE5 content automation: JSON to DataAssets to live editor updates\"></p><p><a href=\"https://fall.is/news/n000001-json-pipeline/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-02T11:43:34+00:00"
+    },
+    {
+      "id": "https://fall.is/core/000001-why-we-make-al/",
+      "url": "https://fall.is/core/000001-why-we-make-al/",
+      "title": "Why We Make ALIS: The Enemy Within",
+      "summary": "We accept the challenge - to create a world harsh and real down to the last detail, without killing the soul of the game.",
+      "content_html": "<p>We accept the challenge - to create a world harsh and real down to the last detail, without killing the soul of the game.</p>",
+      "date_published": "2026-11-30T17:35:42+00:00"
+    }
+  ]
+}

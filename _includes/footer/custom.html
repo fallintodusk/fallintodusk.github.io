@@ -10,4 +10,21 @@
   <span class="footer-policy-sep">·</span>
   <a href="/press/">Press</a>
 </div>
+<div class="page__footer-follow page__footer-follow--catalog">
+  <ul class="social-icons">
+    {% if site.data.ui-text[site.locale].follow_label %}
+      <li><strong>{{ site.data.ui-text[site.locale].follow_label }}</strong></li>
+    {% endif %}
+    {% for item in site.footer.channels %}
+      {% assign channel = site.data.channels.entries | where: 'id', item.id | first %}
+      {% if channel.url %}
+        <li><a href="{{ channel.url | escape }}" target="_blank" rel="nofollow noopener noreferrer"><i class="{{ item.icon | escape }}" aria-hidden="true"></i> {{ item.label | escape }}</a></li>
+      {% endif %}
+    {% endfor %}
+    <li><a href="{{ '/community/channels/' | relative_url }}" target="_blank" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-globe" aria-hidden="true"></i> Official channels</a></li>
+    {% unless site.atom_feed.hide %}
+      <li><a href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ '/feed.xml' | relative_url }}{% endif %}"><i class="fas fa-fw fa-rss-square" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].feed_label | default: 'Feed' }}</a></li>
+    {% endunless %}
+  </ul>
+</div>
 <!-- end custom footer snippets -->
