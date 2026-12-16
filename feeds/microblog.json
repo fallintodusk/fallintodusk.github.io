@@ -5,6 +5,12 @@
   "feed_url": "https://fall.is/feeds/microblog.json",
   "items": [
     {
+      "id": "https://fall.is/tech/000010-rhythm-and-imp/",
+      "url": "https://fall.is/tech/000010-rhythm-and-imp/",
+      "content_html": "<p>🎮 Rhythm and Improvisation</p><p>Patterns and noise are foundational tools for creating believable, varied, and efficient materials.</p><p><img src=\"https://lh3.googleusercontent.com/d/11LtY7yD5dHen7Nsora2IundjM0ezBI_A\" alt=\"Rhythm and Improvisation\"></p><p><a href=\"https://fall.is/tech/000010-rhythm-and-imp/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-16T20:00:07+00:00"
+    },
+    {
       "id": "https://fall.is/tech/000009-mastering-entr/",
       "url": "https://fall.is/tech/000009-mastering-entr/",
       "content_html": "<p>🎮 Mastering Entropy: Embodiments</p><p>Objects is a repository of grouped game entities with unique identity, placed in the game world.</p><p><img src=\"https://lh3.googleusercontent.com/d/1uFtxf1rsVnhbVbQNfgmgpIiRBC5yEEAS\" alt=\"Mastering Entropy: Embodiments\"></p><p><a href=\"https://fall.is/tech/000009-mastering-entr/\">Read more on fall.is</a></p>",
