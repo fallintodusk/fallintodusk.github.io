@@ -5,6 +5,12 @@
   "feed_url": "https://fall.is/feeds/microblog.json",
   "items": [
     {
+      "id": "https://fall.is/tech/000012-unreality-laye/",
+      "url": "https://fall.is/tech/000012-unreality-laye/",
+      "content_html": "<p>🎮 Unreality Layers</p><p>Material Layers is a builder for creating complex materials from multiple layers that stack on top of one another.</p><p><img src=\"https://lh3.googleusercontent.com/d/1hmZA7kORNEutVy4_KZGlzRR6njNHNiXt\" alt=\"Unreality Layers\"></p><p><a href=\"https://fall.is/tech/000012-unreality-laye/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-19T19:37:50+00:00"
+    },
+    {
       "id": "https://fall.is/tech/000011-world-scale-ma/",
       "url": "https://fall.is/tech/000011-world-scale-ma/",
       "content_html": "<p>🎮 World Scale Matters</p><p>World Material works as a universal, flexible wrapper for static objects, where textures keep a constant scale in world space.</p><p><img src=\"https://lh3.googleusercontent.com/d/1q41QUZdMpDcG4OEWma0ZveUjW6QofM6R\" alt=\"World Scale Matters\"></p><p><a href=\"https://fall.is/tech/000011-world-scale-ma/\">Read more on fall.is</a></p>",
