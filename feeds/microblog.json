@@ -5,6 +5,12 @@
   "feed_url": "https://fall.is/feeds/microblog.json",
   "items": [
     {
+      "id": "https://fall.is/tech/000013-magic-of-lies/",
+      "url": "https://fall.is/tech/000013-magic-of-lies/",
+      "content_html": "<p>🎮 Magic of Lies</p><p>Material Layer Blend - a principle for combining material layers that creates a lightweight, quickly tunable system for blending surface effects - whether paint, dirt, rust, or scratches layered on top of one another.</p><p><img src=\"https://lh3.googleusercontent.com/d/1yB63NyB5srn2HL-cHj02TRacTFK65zoc\" alt=\"Magic of Lies\"></p><p><a href=\"https://fall.is/tech/000013-magic-of-lies/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-21T06:49:48+00:00"
+    },
+    {
       "id": "https://fall.is/tech/000012-unreality-laye/",
       "url": "https://fall.is/tech/000012-unreality-laye/",
       "content_html": "<p>🎮 Unreality Layers</p><p>Material Layers is a builder for creating complex materials from multiple layers that stack on top of one another.</p><p><img src=\"https://lh3.googleusercontent.com/d/1hmZA7kORNEutVy4_KZGlzRR6njNHNiXt\" alt=\"Unreality Layers\"></p><p><a href=\"https://fall.is/tech/000012-unreality-laye/\">Read more on fall.is</a></p>",
