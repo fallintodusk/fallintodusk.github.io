@@ -173,6 +173,7 @@ exclude:
   - DATA_DELETION.md
   - PRIVACY.md
   - TRADEMARKS.md
+  - assets/README.md
   - assets/images/README.md
   - todo
 keep_files:

@@ -1,3 +1,5 @@
 # Site documentation
 
-- [Design](design/) owns the public site's design and acceptance guide.
+These guides cover the public website.
+
+- [Design](design/) covers page structure, preview production and acceptance.

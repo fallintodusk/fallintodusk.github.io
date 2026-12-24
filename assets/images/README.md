@@ -1,6 +1,6 @@
 # Image Assets
 
-- `teaser.jpg` is used by an existing site surface. Do not repurpose or replace
-  it for the homepage trailer card.
-- The homepage trailer card currently uses no poster image. If a poster is ever
-  needed, create a separate asset with a trailer-specific filename.
+This directory holds static site artwork.
+
+- [Site teaser](teaser.jpg) is the shared teaser image.
+- [Image usage](../../docs/design/guide.md#content-and-media) covers trailer posters.

@@ -34,10 +34,17 @@ reviewed project priority.
 Use a YAML list for post tags. Reuse existing names and use lowercase words
 joined by hyphens for new tags. Each tag must have a unique archive anchor.
 
-The [video catalog](../../_data/videos.yml) owns the homepage preview sources,
-captions, and destinations. Keep the default preview and its link available
-with JavaScript disabled. Use the [media encoding guidance](../../README.md#homepage-preview-media)
-for preview files.
+The [video catalog](../../_data/videos.yml) owns each homepage clip. Use `title`
+for accessible link and button labels, `headline` for the first visible line and
+`caption` for supporting text. Omit `headline` to use the shared headline in the
+[homepage template](../../index.html). The card opens the silent MP4 in `source`
+until you add the public YouTube link as `url`.
+
+Jekyll shows the first clip and its link without JavaScript. The
+[carousel](../../assets/js/alis-trailer.js) starts on a random clip and advances
+when playback ends. Follow the [preview media guide](preview_media.md) for encoding.
+The card uses no poster. If it needs one, create a trailer-specific file and
+leave the [site teaser](../../assets/images/teaser.jpg) unchanged.
 
 ## Contact and privacy
 
@@ -50,6 +57,7 @@ site's cookie and analytics practices.
 
 - Check navigation and heading hierarchy at desktop and mobile widths. Verify direct URLs, legacy anchors, and the links available with scripts blocked.
 - Follow footer and directory destinations. Distinguish broken destinations from sign-in prompts, rate limits, and automated-access restrictions.
-- Play the homepage clips and confirm the captions and video links follow the selected clip. Follow release verification references from [Trust](../../_pages/trust.md) to the signing key and release files.
+- Check that the headline, caption and link follow the video on manual selection, automatic advance and wraparound. With scripts blocked, check the first clip and its link.
+- Follow release verification references from [Trust](../../_pages/trust.md) to the signing key and release files.
 - Allow Cloudflare's cookieless performance measurements. Check the homepage for Google Analytics, advertising trackers, and tracking cookies. The [homepage suite](../../test/homepage.cjs) covers recognized requests and cookie names.
 - Run the [browser suite](../../test/) against the intended build. Production acceptance uses `https://fall.is/`.
