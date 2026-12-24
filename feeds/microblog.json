@@ -5,6 +5,36 @@
   "feed_url": "https://fall.is/feeds/microblog.json",
   "items": [
     {
+      "id": "https://fall.is/tech/000013-magic-of-lies/",
+      "url": "https://fall.is/tech/000013-magic-of-lies/",
+      "content_html": "<p>🎮 Magic of Lies</p><p>Material Layer Blend - a principle for combining material layers that creates a lightweight, quickly tunable system for blending surface effects - whether paint, dirt, rust, or scratches layered on top of one another.</p><p><img src=\"https://lh3.googleusercontent.com/d/1yB63NyB5srn2HL-cHj02TRacTFK65zoc\" alt=\"Magic of Lies\"></p><p><a href=\"https://fall.is/tech/000013-magic-of-lies/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-21T06:49:48+00:00"
+    },
+    {
+      "id": "https://fall.is/tech/000012-unreality-laye/",
+      "url": "https://fall.is/tech/000012-unreality-laye/",
+      "content_html": "<p>🎮 Unreality Layers</p><p>Material Layers is a builder for creating complex materials from multiple layers that stack on top of one another.</p><p><img src=\"https://lh3.googleusercontent.com/d/1hmZA7kORNEutVy4_KZGlzRR6njNHNiXt\" alt=\"Unreality Layers\"></p><p><a href=\"https://fall.is/tech/000012-unreality-laye/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-19T19:37:50+00:00"
+    },
+    {
+      "id": "https://fall.is/tech/000011-world-scale-ma/",
+      "url": "https://fall.is/tech/000011-world-scale-ma/",
+      "content_html": "<p>🎮 World Scale Matters</p><p>World Material works as a universal, flexible wrapper for static objects, where textures keep a constant scale in world space.</p><p><img src=\"https://lh3.googleusercontent.com/d/1q41QUZdMpDcG4OEWma0ZveUjW6QofM6R\" alt=\"World Scale Matters\"></p><p><a href=\"https://fall.is/tech/000011-world-scale-ma/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-17T20:00:06+00:00"
+    },
+    {
+      "id": "https://fall.is/tech/000010-rhythm-and-imp/",
+      "url": "https://fall.is/tech/000010-rhythm-and-imp/",
+      "content_html": "<p>🎮 Rhythm and Improvisation</p><p>Patterns and noise are foundational tools for creating believable, varied, and efficient materials.</p><p><img src=\"https://lh3.googleusercontent.com/d/11LtY7yD5dHen7Nsora2IundjM0ezBI_A\" alt=\"Rhythm and Improvisation\"></p><p><a href=\"https://fall.is/tech/000010-rhythm-and-imp/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-16T20:00:07+00:00"
+    },
+    {
+      "id": "https://fall.is/tech/000009-mastering-entr/",
+      "url": "https://fall.is/tech/000009-mastering-entr/",
+      "content_html": "<p>🎮 Mastering Entropy: Embodiments</p><p>Objects is a repository of grouped game entities with unique identity, placed in the game world.</p><p><img src=\"https://lh3.googleusercontent.com/d/1uFtxf1rsVnhbVbQNfgmgpIiRBC5yEEAS\" alt=\"Mastering Entropy: Embodiments\"></p><p><a href=\"https://fall.is/tech/000009-mastering-entr/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-15T20:00:07+00:00"
+    },
+    {
       "id": "https://fall.is/tech/000008-mastering-entr/",
       "url": "https://fall.is/tech/000008-mastering-entr/",
       "content_html": "<p>🎮 Mastering Entropy: Strata</p><p>Elements is the place for seamless, universal materials that are reused many times and applied to any static objects. They do not need the object’s UV unwrap - they use world-space coordinates.</p><p><img src=\"https://lh3.googleusercontent.com/d/1aBoiINFS5hjHlqcigLGXgbvp7Om762Q6\" alt=\"Mastering Entropy: Strata\"></p><p><a href=\"https://fall.is/tech/000008-mastering-entr/\">Read more on fall.is</a></p>",
