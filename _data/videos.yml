@@ -9,3 +9,9 @@
   source: /assets/media/alis-worldgen-loop.mp4
   url: https://youtu.be/zZOI2uBskSA
   caption: World generation · ALIS reconstruction
+
+- id: daylight
+  headline: The World Breathes.
+  title: ALIS 3.0.0 — The World Breathes
+  source: /assets/media/alis-daylight-loop.mp4
+  caption: Real-world sunlight · procedural sound and visuals

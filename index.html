@@ -4,9 +4,10 @@ title: "Learn. Survive. Connect."
 ---
 
 {% assign first_clip = site.data.videos | first %}
+{% assign default_headline = "Open-source survival game set in reconstructed real places." %}
 <div class="alis-trailer-card">
-  <a href="{{ first_clip.url | escape }}"
-     aria-label="Watch {{ first_clip.title | escape }} on YouTube"
+  <a href="{{ first_clip.url | default: first_clip.source | relative_url | escape }}"
+     aria-label="Watch {{ first_clip.title | escape }}{% if first_clip.url %} on YouTube{% else %} (silent preview){% endif %}"
      aria-describedby="alis-trailer-caption"
      target="_blank"
      rel="noopener">
@@ -14,15 +15,16 @@ title: "Learn. Survive. Connect."
            src="{{ first_clip.source | relative_url }}"
            autoplay muted loop playsinline preload="metadata"></video>
     <p class="alis-trailer-copy">
-      Open-source survival game set in reconstructed real places.
+      <span data-trailer-headline>{{ first_clip.headline | default: default_headline | escape }}</span>
       <span class="alis-trailer-caption" id="alis-trailer-caption" data-trailer-caption>{{ first_clip.caption | escape }}</span>
     </p>
   </a>
   <div class="alis-trailer-dots" role="group" aria-label="Homepage trailer clips" hidden>
     {% for clip in site.data.videos %}
     <button type="button" class="alis-trailer-dot" data-clip="{{ forloop.index0 }}"
-            data-src="{{ clip.source | relative_url }}" data-href="{{ clip.url | escape }}"
-            data-label="Watch {{ clip.title | escape }} on YouTube" data-caption="{{ clip.caption | escape }}"
+            data-headline="{{ clip.headline | default: default_headline | escape }}"
+            data-src="{{ clip.source | relative_url }}" data-href="{{ clip.url | default: clip.source | relative_url | escape }}"
+            data-label="Watch {{ clip.title | escape }}{% if clip.url %} on YouTube{% else %} (silent preview){% endif %}" data-caption="{{ clip.caption | escape }}"
             aria-label="Show the {{ clip.title | escape }} clip"></button>
     {% endfor %}
   </div>

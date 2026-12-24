@@ -5,15 +5,17 @@ This is the official site of the FallIntoDusk / Alis project
 
 ## Homepage preview media
 
-The homepage trailer card serves two small muted H.264 preview clips from `assets/media/`:
+The homepage trailer card serves small muted H.264 preview clips from `assets/media/`:
 
 - `alis-trailer-loop.mp4` — ALIS 1.0.0 trailer loop, 24 fps.
 - `alis-worldgen-loop.mp4` — world-generation ("Build the Game") loop, 30 fps.
+- `alis-daylight-loop.mp4` — ALIS 3.0.0 ("The World Breathes") loop, 30 fps.
 
 `_data/videos.yml` owns the clips, captions, and full-video links. Jekyll renders
 the first clip for visitors without JavaScript. `assets/js/alis-trailer.js` starts
 on a random clip, advances when it ends, and updates the caption and link when a
-visitor switches clips.
+visitor switches clips. Omit `url` until the YouTube video is public. Without it,
+the card opens the silent preview directly.
 
 Encoding rules for new or re-encoded previews:
 
@@ -26,7 +28,7 @@ Encoding rules for new or re-encoded previews:
 `alis-trailer-loop.mp4` is a 24 fps graded encode retained unchanged and does not
 follow the compression-only rule; `alis-worldgen-loop.mp4` does.
 
-`assets/media/alis-worldgen-loop.mp4` is exempted from the repository's `*.mp4`
+Exempt each served MP4 from the repository's `*.mp4`
 Git LFS rule in `.gitattributes` because GitHub Pages branch deploys serve these
 previews as plain blobs.
 
@@ -41,12 +43,13 @@ ffmpeg -i WorldGeneration.mp4 \
 
 ## GitHub README previews
 
-The ALIS repository README shows the same two clips as animated images, because
+The ALIS repository README uses homepage clips as animated images, because
 GitHub removes `<video>` from rendered Markdown. `assets/media/` holds one AVIF
 image sequence per loop, generated from that loop and never edited by hand:
 
 - `alis-trailer-loop.avif` — from `alis-trailer-loop.mp4`.
 - `alis-worldgen-loop.avif` — from `alis-worldgen-loop.mp4`.
+- `alis-daylight-loop.avif` — from `alis-daylight-loop.mp4`, skipping two black frames.
 
 Regenerate a file whenever its loop changes:
 
@@ -67,4 +70,9 @@ ffmpeg -i assets/media/alis-worldgen-loop.mp4 \
   -vf "scale=480:-2:flags=lanczos" \
   -an -c:v libsvtav1 -crf 40 -preset 4 -pix_fmt yuv420p -loop 0 \
   assets/media/alis-worldgen-loop.avif
+
+ffmpeg -i assets/media/alis-daylight-loop.mp4 \
+  -vf "trim=start_frame=2,setpts=PTS-STARTPTS,scale=480:-2:flags=lanczos" \
+  -an -c:v libsvtav1 -crf 40 -preset 4 -pix_fmt yuv420p -loop 0 \
+  assets/media/alis-daylight-loop.avif
 ```

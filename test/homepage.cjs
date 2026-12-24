@@ -69,17 +69,35 @@ test('homepage review checks on a running Jekyll site', async (t) => {
   await t.test('keeps captions and links with the selected clip', async () => {
     const { page, context } = await openHome({ viewport: { width: 320, height: 844 } });
     const caption = page.locator('[data-trailer-caption]');
+    const headline = page.locator('[data-trailer-headline]');
     const trailer = page.locator('.alis-trailer-card a');
     const video = page.locator('.alis-trailer-video');
     await page.getByRole('button', { name: /ALIS 1\.0\.0 trailer/ }).click();
     assert.match(await caption.textContent(), /real locations and ALIS footage/);
+    const defaultHeadline = await headline.textContent();
     assert.match(await trailer.getAttribute('href'), /eIJHYsPgNnM/);
     const description = await caption.boundingBox();
     const controls = await page.locator('.alis-trailer-dots').boundingBox();
     assert.ok(description.y + description.height <= controls.y);
     await video.dispatchEvent('ended');
     assert.match(await caption.textContent(), /ALIS reconstruction/);
+    assert.equal(await headline.textContent(), defaultHeadline);
     assert.match(await trailer.getAttribute('href'), /zZOI2uBskSA/);
+    await video.dispatchEvent('ended');
+    assert.equal(await caption.textContent(), 'Real-world sunlight · procedural sound and visuals');
+    assert.equal(await headline.textContent(), 'The World Breathes.');
+    const daylightCaption = await caption.boundingBox();
+    assert.ok(daylightCaption.y + daylightCaption.height <= (await page.locator('.alis-trailer-dots').boundingBox()).y);
+    assert.equal(await video.getAttribute('src'), '/assets/media/alis-daylight-loop.mp4');
+    const href = await trailer.getAttribute('href');
+    if (href === await video.getAttribute('src')) {
+      assert.match(await trailer.getAttribute('aria-label'), /silent preview/);
+    } else {
+      assert.match(href, /^https:\/\/(www\.youtube\.com\/watch\?v=|youtu\.be\/)/);
+      assert.match(await trailer.getAttribute('aria-label'), /on YouTube/);
+    }
+    await video.dispatchEvent('ended');
+    assert.equal(await headline.textContent(), defaultHeadline);
     assert.equal(await page.getByRole('link', { name: 'Play ALIS', exact: true }).getAttribute('href'), '/play/');
     assert.equal(await page.getByRole('link', { name: 'Explore the systems', exact: true }).getAttribute('href'), '/systems/');
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);

@@ -15,6 +15,7 @@
 
   var card = document.querySelector(".alis-trailer-card");
   var link = card ? card.querySelector("a") : null;
+  var headline = document.querySelector("[data-trailer-headline]");
   var caption = document.querySelector("[data-trailer-caption]");
   var dotsWrap = card ? card.querySelector(".alis-trailer-dots") : null;
   var dots = dotsWrap
@@ -49,6 +50,9 @@
     if (link) {
       link.setAttribute("href", item.href);
       link.setAttribute("aria-label", item.label);
+    }
+    if (headline) {
+      headline.textContent = item.headline;
     }
     if (caption) {
       caption.textContent = item.caption;
