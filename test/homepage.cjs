@@ -66,6 +66,23 @@ test('homepage review checks on a running Jekyll site', async (t) => {
     await context.close();
   });
 
+  await t.test('covers the whole catalog before repeating a starting clip', async () => {
+    const { page, context } = await openHome();
+    const sources = await page.locator('.alis-trailer-dot').evaluateAll(dots => dots.map(dot => dot.dataset.src));
+    // A repeated draw must still visit every clip, including a newly added one.
+    await page.addInitScript(() => { Math.random = () => 0.99999; });
+    await page.evaluate(() => sessionStorage.clear());
+    const starts = [];
+    for (let i = 0; i <= sources.length; i++) {
+      await page.reload();
+      starts.push(await page.locator('.alis-trailer-video').getAttribute('src'));
+    }
+    assert.equal(starts[0], sources.at(-1));
+    assert.deepEqual(starts.slice(0, -1).sort(), [...sources].sort());
+    if (sources.length > 1) assert.notEqual(starts.at(-1), starts.at(-2));
+    await context.close();
+  });
+
   await t.test('keeps captions and links with the selected clip', async () => {
     const { page, context } = await openHome({ viewport: { width: 320, height: 844 } });
     const caption = page.locator('[data-trailer-caption]');
@@ -89,13 +106,8 @@ test('homepage review checks on a running Jekyll site', async (t) => {
     const daylightCaption = await caption.boundingBox();
     assert.ok(daylightCaption.y + daylightCaption.height <= (await page.locator('.alis-trailer-dots').boundingBox()).y);
     assert.equal(await video.getAttribute('src'), '/assets/media/alis-daylight-loop.mp4');
-    const href = await trailer.getAttribute('href');
-    if (href === await video.getAttribute('src')) {
-      assert.match(await trailer.getAttribute('aria-label'), /silent preview/);
-    } else {
-      assert.match(href, /^https:\/\/(www\.youtube\.com\/watch\?v=|youtu\.be\/)/);
-      assert.match(await trailer.getAttribute('aria-label'), /on YouTube/);
-    }
+    assert.equal(await trailer.getAttribute('href'), 'https://youtu.be/QWI4DgoSbkM');
+    await page.locator('.alis-trailer-dot').last().click();
     await video.dispatchEvent('ended');
     assert.equal(await headline.textContent(), defaultHeadline);
     assert.equal(await page.getByRole('link', { name: 'Play ALIS', exact: true }).getAttribute('href'), '/play/');

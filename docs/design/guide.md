@@ -41,8 +41,10 @@ for accessible link and button labels, `headline` for the first visible line and
 until you add the public YouTube link as `url`.
 
 Jekyll shows the first clip and its link without JavaScript. The
-[carousel](../../assets/js/alis-trailer.js) starts on a random clip and advances
-when playback ends. Follow the [preview media guide](preview_media.md) for encoding.
+[carousel](../../assets/js/alis-trailer.js) picks a random opening clip from
+those that have yet to open in this tab's current round. New clips join the
+round automatically. With session storage blocked, each load draws independently.
+Playback advances in catalog order. Follow the [preview media guide](preview_media.md) for encoding.
 The card uses no poster. If it needs one, create a trailer-specific file and
 leave the [site teaser](../../assets/images/teaser.jpg) unchanged.
 

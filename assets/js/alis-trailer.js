@@ -73,7 +73,41 @@
   // "ended" event, which does not fire while loop is on.
   video.loop = false;
 
-  var start = Math.floor(Math.random() * items.length);
+  function chooseStart() {
+    var key = "alis.trailer.starts";
+    var sources = items.map(function (item) { return item.src; });
+    var catalog = new Set(sources);
+    var history = [];
+    try {
+      var saved = JSON.parse(window.sessionStorage.getItem(key));
+      if (Array.isArray(saved)) {
+        history = saved.filter(function (src) { return catalog.has(src); });
+      }
+    } catch (error) {
+      console.warn("Starting a fresh trailer rotation.", error.name);
+      if (error.name === "SecurityError") return Math.floor(Math.random() * items.length);
+    }
+
+    var seen = new Set(history);
+    var available = sources.filter(function (src) { return !seen.has(src); });
+    if (!available.length) {
+      // Avoid an immediate repeat where two rounds meet.
+      var last = history[history.length - 1];
+      available = sources.filter(function (src) { return src !== last; });
+      if (!available.length) available = sources;
+      history = [];
+    }
+    var selected = available[Math.floor(Math.random() * available.length)];
+    history.push(selected);
+    try {
+      window.sessionStorage.setItem(key, JSON.stringify(history));
+    } catch (error) {
+      console.warn("Could not save trailer rotation for this tab.", error.name);
+    }
+    return sources.indexOf(selected);
+  }
+
+  var start = chooseStart();
   // Index 0 is already the HTML src, so only reload when the roll picks another.
   activate(start, start !== 0);
 
