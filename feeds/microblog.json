@@ -5,6 +5,12 @@
   "feed_url": "https://fall.is/feeds/microblog.json",
   "items": [
     {
+      "id": "https://fall.is/tech/000014-dusk-light/",
+      "url": "https://fall.is/tech/000014-dusk-light/",
+      "content_html": "<p>🎮 Dusk Light</p><p>Lumen is a real-time system for dynamic lighting and reflections. It reacts to movement and time-of-day changes and works well with Nanite (a technology for highly detailed models).</p><p><img src=\"https://lh3.googleusercontent.com/d/1IcvMT0mVl75tNkW5xmD_2o5nUmMFQnXB\" alt=\"Dusk Light\"></p><p><a href=\"https://fall.is/tech/000014-dusk-light/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-24T19:12:50+00:00"
+    },
+    {
       "id": "https://fall.is/tech/000013-magic-of-lies/",
       "url": "https://fall.is/tech/000013-magic-of-lies/",
       "content_html": "<p>🎮 Magic of Lies</p><p>Material Layer Blend - a principle for combining material layers that creates a lightweight, quickly tunable system for blending surface effects - whether paint, dirt, rust, or scratches layered on top of one another.</p><p><img src=\"https://lh3.googleusercontent.com/d/1yB63NyB5srn2HL-cHj02TRacTFK65zoc\" alt=\"Magic of Lies\"></p><p><a href=\"https://fall.is/tech/000013-magic-of-lies/\">Read more on fall.is</a></p>",
