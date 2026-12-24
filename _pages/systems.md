@@ -14,7 +14,7 @@ Explore the Unreal Engine 5 C++ systems in the public ALIS source. The [plugin i
 
 ## Survival Physiology
 
-Metabolism tracks calories, hydration, fatigue, and condition. Physical activity changes energy use, and crossing vitals thresholds can affect stamina and recovery.
+ALIS uses metabolic equivalents (METs) to calculate how much energy and water the character uses during physical activity. Fatigue, hunger, and dehydration affect stamina and recovery.
 
 [Vitals source and documentation](https://github.com/fallintodusk/alis/blob/main/Plugins/Gameplay/ProjectVitals/README.md)
 
@@ -59,7 +59,9 @@ The shared UI framework uses JSON layouts, view models, and reusable C++ compone
 
 ## World
 
-The world pipeline uses geographic data such as elevation, streets, and building footprints to generate areas that can stream during play.
+ALIS reconstructs real places from geospatial data. Elevation data shapes the terrain, road networks define the street layout, and building footprints determine each building’s position and outline. The world streams in sections during play.
+
+In the Unreal Editor, data-driven blueprints define how reusable architectural components fit together to form buildings.
 
 [Territory generation guide](https://github.com/fallintodusk/alis/blob/main/Plugins/World/ProjectWorld/docs/territory_generation.md)
 

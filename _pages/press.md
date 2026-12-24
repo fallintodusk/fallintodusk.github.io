@@ -20,9 +20,11 @@ layout: default
 | License policy | https://fall.is/license/ |
 | Website | https://fall.is/ |
 
-## Long Description
+## Description
 
-ALIS is building an open-source survival world in Unreal Engine 5. The single-player prototype lets players explore reconstructed parts of Kazan and Manhattan. The [Systems page]({{ '/systems/' | relative_url }}) connects the world pipeline and gameplay systems to their public source and documentation.
+ALIS is an open-source UE5 survival simulation using geospatial data for terrain, roads, building placement and lighting, alongside MET-based human metabolism and data-driven architectural composition.
+
+[Explore the systems]({{ '/systems/' | relative_url }})
 
 ## Assets
 
