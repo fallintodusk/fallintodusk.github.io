@@ -5,6 +5,12 @@
   "feed_url": "https://fall.is/feeds/microblog.json",
   "items": [
     {
+      "id": "https://fall.is/world/000015-life-echoes/",
+      "url": "https://fall.is/world/000015-life-echoes/",
+      "content_html": "<p>🎮 Life Echoes</p><p>In the game, we capture the atmosphere of people’s lives and carefully weave realistic household items into the residents’ stories.</p><p><img src=\"https://lh3.googleusercontent.com/d/186vRsXpl2feCCX0bOYHh1rMoyERm2UAy\" alt=\"Life Echoes\"></p><p><a href=\"https://fall.is/world/000015-life-echoes/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-26T15:01:06+00:00"
+    },
+    {
       "id": "https://fall.is/news/n000007-alis-3-0-0-official-trailer/",
       "url": "https://fall.is/news/n000007-alis-3-0-0-official-trailer/",
       "content_html": "<p>🎮 ALIS 3.0.0 — The World Breathes | Official Trailer</p><p>See ALIS 3.0.0 in action!</p><p><img src=\"https://lh3.googleusercontent.com/d/1hxUveX9oFVJSmU4b6aaYk4DolQxOFfsk\" alt=\"ALIS 3.0.0 — The World Breathes | Official Trailer\"></p><p><img src=\"https://lh3.googleusercontent.com/d/1fQEU-F_IDuLIkyKDEgH8uyW_aqR3DXOc\" alt=\"ALIS 3.0.0 — The World Breathes | Official Trailer\"></p><p><a href=\"https://fall.is/news/n000007-alis-3-0-0-official-trailer/\">Read more on fall.is</a></p>",
