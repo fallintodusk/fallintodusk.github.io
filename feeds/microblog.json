@@ -5,6 +5,12 @@
   "feed_url": "https://fall.is/feeds/microblog.json",
   "items": [
     {
+      "id": "https://fall.is/tech/000016-shadow-wisdom/",
+      "url": "https://fall.is/tech/000016-shadow-wisdom/",
+      "content_html": "<p>🎮 Shadow Wisdom</p><p>To achieve clean, believable shadows, we use Virtual Shadow Maps (VSM).</p><p><img src=\"https://lh3.googleusercontent.com/d/1NlSq2sI5IdrcdyvlKf3Gc1DEE8ar3dz5\" alt=\"Shadow Wisdom\"></p><p><a href=\"https://fall.is/tech/000016-shadow-wisdom/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-27T14:07:01+00:00"
+    },
+    {
       "id": "https://fall.is/world/000015-life-echoes/",
       "url": "https://fall.is/world/000015-life-echoes/",
       "content_html": "<p>🎮 Life Echoes</p><p>In the game, we capture the atmosphere of people’s lives and carefully weave realistic household items into the residents’ stories.</p><p><img src=\"https://lh3.googleusercontent.com/d/186vRsXpl2feCCX0bOYHh1rMoyERm2UAy\" alt=\"Life Echoes\"></p><p><a href=\"https://fall.is/world/000015-life-echoes/\">Read more on fall.is</a></p>",
