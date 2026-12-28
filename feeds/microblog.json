@@ -5,6 +5,12 @@
   "feed_url": "https://fall.is/feeds/microblog.json",
   "items": [
     {
+      "id": "https://fall.is/tech/000017-control-random/",
+      "url": "https://fall.is/tech/000017-control-random/",
+      "content_html": "<p>🎮 Control Randomness</p><p>To preserve variety in the environment without losing scene cohesion, it’s important to balance randomness and spatial harmony.</p><p><img src=\"https://lh3.googleusercontent.com/d/1j-dSTbdF_bJG7SmmepxSK3_kH1QyrnTS\" alt=\"Control Randomness\"></p><p><a href=\"https://fall.is/tech/000017-control-random/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-28T16:04:51+00:00"
+    },
+    {
       "id": "https://fall.is/tech/000016-shadow-wisdom/",
       "url": "https://fall.is/tech/000016-shadow-wisdom/",
       "content_html": "<p>🎮 Shadow Wisdom</p><p>To achieve clean, believable shadows, we use Virtual Shadow Maps (VSM).</p><p><img src=\"https://lh3.googleusercontent.com/d/1NlSq2sI5IdrcdyvlKf3Gc1DEE8ar3dz5\" alt=\"Shadow Wisdom\"></p><p><a href=\"https://fall.is/tech/000016-shadow-wisdom/\">Read more on fall.is</a></p>",
