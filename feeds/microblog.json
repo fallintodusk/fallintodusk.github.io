@@ -5,6 +5,12 @@
   "feed_url": "https://fall.is/feeds/microblog.json",
   "items": [
     {
+      "id": "https://fall.is/tech/000019-nanobots/",
+      "url": "https://fall.is/tech/000019-nanobots/",
+      "content_html": "<p>🎮 Nanobots</p><p>Previously, having many detailed objects caused sharp FPS drops and required manual LODs.</p><p><img src=\"https://lh3.googleusercontent.com/d/1T6NO3NebLskUQrCwYCsogYryOvBiC7aW\" alt=\"Nanobots\"></p><p><a href=\"https://fall.is/tech/000019-nanobots/\">Read more on fall.is</a></p>",
+      "date_published": "2026-12-30T16:00:10+00:00"
+    },
+    {
       "id": "https://fall.is/tech/000018-black-and-whit/",
       "url": "https://fall.is/tech/000018-black-and-whit/",
       "content_html": "<p>🎮 Black and white dances</p><p>The rhythm of the scene is set by a dynamic day-night cycle that runs on a combination of technologies - Lumen handles indirect light and reflections, VSM handles shadows, and post-processing polishes the final palette.</p><p><img src=\"https://lh3.googleusercontent.com/d/1dmzYEfsM1Zn9M6gDUOthZ9tjICSm9Fze\" alt=\"Black and white dances\"></p><p><a href=\"https://fall.is/tech/000018-black-and-whit/\">Read more on fall.is</a></p>",
