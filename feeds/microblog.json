@@ -5,6 +5,12 @@
   "feed_url": "https://fall.is/feeds/microblog.json",
   "items": [
     {
+      "id": "https://fall.is/world/000020-exchange/",
+      "url": "https://fall.is/world/000020-exchange/",
+      "content_html": "<p>🎮 Exchange</p><p>One of the key locations is an abandoned shopping mall, based on a real place. We conveyed an atmosphere of desolation and looting - silence, dust, and traces of haste.</p><p><img src=\"https://lh3.googleusercontent.com/d/1aBb5HKo5HvARQl_jYT08d7nJkRtYfbDx\" alt=\"Exchange\"></p><p><a href=\"https://fall.is/world/000020-exchange/\">Read more on fall.is</a></p>",
+      "date_published": "2027-01-01T17:00:41+00:00"
+    },
+    {
       "id": "https://fall.is/tech/000019-nanobots/",
       "url": "https://fall.is/tech/000019-nanobots/",
       "content_html": "<p>🎮 Nanobots</p><p>Previously, having many detailed objects caused sharp FPS drops and required manual LODs.</p><p><img src=\"https://lh3.googleusercontent.com/d/1T6NO3NebLskUQrCwYCsogYryOvBiC7aW\" alt=\"Nanobots\"></p><p><a href=\"https://fall.is/tech/000019-nanobots/\">Read more on fall.is</a></p>",
